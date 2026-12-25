@@ -27,6 +27,10 @@ The first run downloads the detector (42 MB) and checks its SHA-256 checksum.
 | `LLM_BASE_URL` | Any OpenAI-compatible service | Groq |
 | `MODELS_DIR` | Folder of the detector file | `models` |
 
+Choose how the language model is asked with `--prompt`: `simple`, `strict` (rules against
+inventing), `examples` (model answers to imitate), `positions` (place and size of each object)
+or `combined` (rules and positions, the default).
+
 ## Check the code
 
 ```bash
@@ -42,6 +46,16 @@ Uses 200 random COCO photos (`samples/coco_200.json`); results go to `reports/de
 ```bash
 uv run scripts/export_nano.py
 uv run python -m image_descriptor.evaluation.compare_detectors
+```
+
+## Compare the prompts
+
+Asks every style about the same 20 photos (about 11 minutes, because of the free limit of 10
+requests per minute). A stopped run continues where it was. Results go to `reports/prompts/`.
+
+```bash
+uv run python -m image_descriptor.evaluation.run_prompts
+uv run python -m image_descriptor.evaluation.score_prompts
 ```
 
 ## Credits

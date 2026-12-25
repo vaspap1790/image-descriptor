@@ -7,7 +7,7 @@ from image_descriptor.describer import ImageDescriber
 from image_descriptor.detection import DFineDetector
 from image_descriptor.llm import ChatCompletionsModel
 from image_descriptor.model_files import DFINE_SMALL, ensure_model
-from image_descriptor.prompts import simple_prompt
+from image_descriptor.prompts import PromptBuilder
 
 LLM_TIMEOUT = httpx.Timeout(20.0, connect=5.0)
 DOWNLOAD_TIMEOUT = httpx.Timeout(60.0, connect=10.0)
@@ -19,12 +19,19 @@ def build_detector(settings: Settings) -> DFineDetector:
     return DFineDetector.from_file(path)
 
 
-def build_describer(settings: Settings, client: httpx.Client) -> ImageDescriber:
-    """The caller owns the client, which stays open for the life of the describer."""
-    language_model = ChatCompletionsModel(
+def build_language_model(settings: Settings, client: httpx.Client) -> ChatCompletionsModel:
+    """The caller owns the client, which stays open for the life of the model."""
+    return ChatCompletionsModel(
         client,
         base_url=settings.base_url,
         api_key=settings.api_key,
         model=settings.language_model,
     )
-    return ImageDescriber(build_detector(settings), language_model, simple_prompt)
+
+
+def build_describer(
+    settings: Settings, client: httpx.Client, build_prompt: PromptBuilder
+) -> ImageDescriber:
+    return ImageDescriber(
+        build_detector(settings), build_language_model(settings, client), build_prompt
+    )

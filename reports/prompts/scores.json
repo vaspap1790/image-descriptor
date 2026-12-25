@@ -1,0 +1,77 @@
+{
+  "simple": {
+    "answers": 20,
+    "words": 53.7,
+    "objects_mentioned": 0.988,
+    "details_per_answer": 6.75,
+    "answers_with_details": 20,
+    "answers_about_the_task": 0,
+    "details_by_kind": {
+      "colour": 0.85,
+      "place": 1.35,
+      "light": 1.2,
+      "mood": 1.9,
+      "action": 1.45
+    }
+  },
+  "strict": {
+    "answers": 20,
+    "words": 25.1,
+    "objects_mentioned": 1.0,
+    "details_per_answer": 0.45,
+    "answers_with_details": 7,
+    "answers_about_the_task": 10,
+    "details_by_kind": {
+      "colour": 0,
+      "place": 0.1,
+      "light": 0,
+      "mood": 0,
+      "action": 0.35
+    }
+  },
+  "examples": {
+    "answers": 20,
+    "words": 42.9,
+    "objects_mentioned": 1.0,
+    "details_per_answer": 2.5,
+    "answers_with_details": 19,
+    "answers_about_the_task": 11,
+    "details_by_kind": {
+      "colour": 0.1,
+      "place": 0.6,
+      "light": 0.1,
+      "mood": 0.7,
+      "action": 1
+    }
+  },
+  "positions": {
+    "answers": 20,
+    "words": 56.2,
+    "objects_mentioned": 1.0,
+    "details_per_answer": 2.3,
+    "answers_with_details": 18,
+    "answers_about_the_task": 0,
+    "details_by_kind": {
+      "colour": 0.15,
+      "place": 0.2,
+      "light": 0.35,
+      "mood": 0.55,
+      "action": 1.05
+    }
+  },
+  "combined": {
+    "answers": 20,
+    "words": 45.9,
+    "objects_mentioned": 1.0,
+    "details_per_answer": 1.1,
+    "answers_with_details": 18,
+    "answers_about_the_task": 0,
+    "details_by_kind": {
+      "colour": 0,
+      "place": 0,
+      "light": 0,
+      "mood": 0,
+      "action": 1.1
+    }
+  }
+}

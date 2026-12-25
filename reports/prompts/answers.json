@@ -1,0 +1,1142 @@
+{
+ "000000017379.jpg": {
+  "objects": [
+   {
+    "label": "tv",
+    "confidence": 0.904153048992157,
+    "box": {
+     "left": 0.31049644947052,
+     "top": 0.3417249917984009,
+     "right": 0.6510735154151917,
+     "bottom": 0.5122533440589905
+    }
+   },
+   {
+    "label": "sink",
+    "confidence": 0.8916030526161194,
+    "box": {
+     "left": 0.7831350862979889,
+     "top": 0.8152883350849152,
+     "right": 0.9995666444301605,
+     "bottom": 0.8985516726970673
+    }
+   },
+   {
+    "label": "sink",
+    "confidence": 0.77406907081604,
+    "box": {
+     "left": 0.024821579456329346,
+     "top": 0.9300984740257263,
+     "right": 0.39762556552886963,
+     "bottom": 0.9997383952140808
+    }
+   }
+  ],
+  "answers": {
+   "simple": "The photo shows a compact kitchen area with two sinks side by side, each equipped with a faucet and a small countertop. Above the sinks hangs a flat\u2011screen TV mounted on the wall, its screen slightly angled toward the kitchen. The space is illuminated by overhead lighting, giving the room a bright, functional feel.",
+   "strict": "The photo shows 2 sinks and 1 tv.",
+   "examples": "Objects detected in the photo: 2 sinks, 1 TV. The image shows a modern kitchen with two stainless\u2011steel sinks side by side, each with a faucet and a small countertop. In the background, a flat\u2011screen TV hangs on the wall, adding a touch of contemporary living space.",
+   "positions": "A medium-sized television sits centered on the wall, its screen glowing softly. Two small sinks flank the TV, one positioned at the bottom right and the other at the bottom left, creating a balanced, functional layout. The overall scene feels compact yet well-organized.",
+   "combined": "In the center of the scene sits a medium-sized TV. To the bottom right and bottom left, each a small sink, flank the screen. The sinks occupy the lower corners while the TV remains the focal point in the middle."
+  }
+ },
+ "000000022705.jpg": {
+  "objects": [
+   {
+    "label": "refrigerator",
+    "confidence": 0.9542515873908997,
+    "box": {
+     "left": 0.28045161068439484,
+     "top": 0.125127375125885,
+     "right": 0.7651173323392868,
+     "bottom": 0.8477674126625061
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.9538708329200745,
+    "box": {
+     "left": 0.2979426681995392,
+     "top": 0.1285252571105957,
+     "right": 0.7535407245159149,
+     "bottom": 0.9496102333068848
+    }
+   },
+   {
+    "label": "bottle",
+    "confidence": 0.845943033695221,
+    "box": {
+     "left": 0.16957822442054749,
+     "top": 0.3307065814733505,
+     "right": 0.21542689204216003,
+     "bottom": 0.44343413412570953
+    }
+   },
+   {
+    "label": "bowl",
+    "confidence": 0.8161345720291138,
+    "box": {
+     "left": 0.04726352542638779,
+     "top": 0.4017375111579895,
+     "right": 0.11077875643968582,
+     "bottom": 0.43784528970718384
+    }
+   },
+   {
+    "label": "oven",
+    "confidence": 0.7175773978233337,
+    "box": {
+     "left": 0.052525609731674194,
+     "top": 0.532246470451355,
+     "right": 0.15979215502738953,
+     "bottom": 0.9948405027389526
+    }
+   },
+   {
+    "label": "bottle",
+    "confidence": 0.6509355306625366,
+    "box": {
+     "left": 0.23287180066108704,
+     "top": 0.2936061918735504,
+     "right": 0.27980801463127136,
+     "bottom": 0.44601747393608093
+    }
+   },
+   {
+    "label": "wine glass",
+    "confidence": 0.6315595507621765,
+    "box": {
+     "left": 0.37293021380901337,
+     "top": 0.33081282675266266,
+     "right": 0.41699011623859406,
+     "bottom": 0.4451097100973129
+    }
+   },
+   {
+    "label": "bottle",
+    "confidence": 0.5659907460212708,
+    "box": {
+     "left": 0.37490397691726685,
+     "top": 0.3307095319032669,
+     "right": 0.41608935594558716,
+     "bottom": 0.4058653563261032
+    }
+   },
+   {
+    "label": "bottle",
+    "confidence": 0.5430111885070801,
+    "box": {
+     "left": 0.24559864401817322,
+     "top": 0.29308128356933594,
+     "right": 0.2689831554889679,
+     "bottom": 0.3313194513320923
+    }
+   },
+   {
+    "label": "refrigerator",
+    "confidence": 0.5192252993583679,
+    "box": {
+     "left": 0.2801773399114609,
+     "top": 0.1251291036605835,
+     "right": 0.7704845815896988,
+     "bottom": 0.8457528352737427
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A person stands in a kitchen, holding a wine glass while a bowl sits on the counter. Two refrigerators flank a sleek oven, and four bottles\u2014some empty, some filled\u2014are arranged nearby. The scene captures a casual, well\u2011organized culinary space.",
+   "strict": "The photo shows 4 bottles, 2 refrigerators, 1 person, 1 bowl, 1 oven, and 1 wine glass. The objects are arranged in a kitchen setting. The person is positioned near the appliances.",
+   "examples": "Objects detected in the photo: 4 bottles, 2 refrigerators, 1 person, 1 bowl, 1 oven, 1 wine glass. The image shows a person standing in a kitchen with two refrigerators in the background, a bowl on a counter, and an oven. A wine glass and four bottles are arranged on the countertop, completing the scene.",
+   "positions": "A large refrigerator and a person stand side by side in the center of the frame, both dominating the scene. To the left, a small bowl and two small bottles sit beside a tiny oven at the bottom, while a third bottle sits in the middle left. A small wine glass and another bottle are positioned centrally, and a fourth bottle rests at the top left, completing the arrangement.",
+   "combined": "In the center of the frame a large refrigerator and a large person stand side by side, with a small wine glass also positioned at the center. To the middle left, a small bowl and two small bottles are placed together, while a small oven sits at the bottom left. A third small bottle is positioned at the top left, completing the arrangement."
+  }
+ },
+ "000000025228.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.9368557333946228,
+    "box": {
+     "left": 0.31241585314273834,
+     "top": 0.353865385055542,
+     "right": 0.7049990743398666,
+     "bottom": 0.9057749509811401
+    }
+   },
+   {
+    "label": "surfboard",
+    "confidence": 0.8409796357154846,
+    "box": {
+     "left": 0.21300029754638672,
+     "top": 0.8235545456409454,
+     "right": 0.8295449018478394,
+     "bottom": 0.991864413022995
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A lone surfer stands on a sandy beach, holding a bright blue surfboard under one arm. The sun casts a warm glow over the scene, illuminating the waves gently lapping at the shore. The person\u2019s relaxed posture suggests they are ready to catch the next swell.",
+   "strict": "The photo shows 1 person and 1 surfboard. The person is positioned next to the surfboard. No other objects are present.",
+   "examples": "The photo features a single person standing beside a surfboard. The individual is likely preparing to hit the waves, with the board positioned ready for use. The scene captures a moment of anticipation in a beach setting.",
+   "positions": "A medium\u2011sized person stands centered in the frame, their posture relaxed as they hold a medium surfboard at the bottom center of the image. The surfboard\u2019s sleek shape contrasts with the person\u2019s silhouette, creating a balanced composition that hints at an upcoming wave. The overall scene feels poised, ready for a splash of action.",
+   "combined": "A medium-sized person stands in the center of the frame while a medium-sized surfboard lies at the bottom center."
+  }
+ },
+ "000000026941.jpg": {
+  "objects": [
+   {
+    "label": "suitcase",
+    "confidence": 0.9174792170524597,
+    "box": {
+     "left": 0.3381135165691376,
+     "top": 0.13828927278518677,
+     "right": 0.6784689724445343,
+     "bottom": 0.41216397285461426
+    }
+   },
+   {
+    "label": "suitcase",
+    "confidence": 0.9153199195861816,
+    "box": {
+     "left": 0.4283030182123184,
+     "top": 0.3242556005716324,
+     "right": 0.7609265893697739,
+     "bottom": 0.5274505466222763
+    }
+   },
+   {
+    "label": "suitcase",
+    "confidence": 0.8774664998054504,
+    "box": {
+     "left": 0.23605039715766907,
+     "top": 0.20975250005722046,
+     "right": 0.3627914488315582,
+     "bottom": 0.3737642168998718
+    }
+   },
+   {
+    "label": "suitcase",
+    "confidence": 0.8725131750106812,
+    "box": {
+     "left": 0.2001926302909851,
+     "top": 0.5129378437995911,
+     "right": 0.3653455376625061,
+     "bottom": 0.6916459202766418
+    }
+   },
+   {
+    "label": "suitcase",
+    "confidence": 0.8476413488388062,
+    "box": {
+     "left": 0.2234705090522766,
+     "top": 0.3681287169456482,
+     "right": 0.35961276292800903,
+     "bottom": 0.5187706351280212
+    }
+   },
+   {
+    "label": "suitcase",
+    "confidence": 0.7808272838592529,
+    "box": {
+     "left": 0.3598315715789795,
+     "top": 0.41143716871738434,
+     "right": 0.4573432207107544,
+     "bottom": 0.7003121227025986
+    }
+   },
+   {
+    "label": "suitcase",
+    "confidence": 0.743774950504303,
+    "box": {
+     "left": 0.4287440925836563,
+     "top": 0.4996599853038788,
+     "right": 0.7047151178121567,
+     "bottom": 0.7223015129566193
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.735093891620636,
+    "box": {
+     "left": 0.20126253366470337,
+     "top": 0.0011447817087173462,
+     "right": 0.326806902885437,
+     "bottom": 0.20714838802814484
+    }
+   },
+   {
+    "label": "suitcase",
+    "confidence": 0.648025393486023,
+    "box": {
+     "left": 0.6696402430534363,
+     "top": 0.4934432655572891,
+     "right": 0.7768518328666687,
+     "bottom": 0.6918468326330185
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.5815579891204834,
+    "box": {
+     "left": 0.1620894968509674,
+     "top": 0.008804112672805786,
+     "right": 0.20200657844543457,
+     "bottom": 0.16841265559196472
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A bustling airport scene unfolds as two travelers stand amid a row of eight suitcases, their bags neatly stacked beside them. One person, wearing a navy jacket, holds a small backpack while the other, in a bright scarf, checks a travel itinerary. The background hints at a departure lounge, with a digital board and a faint blur of other passengers in the distance.",
+   "strict": "The photo shows 8 suitcases and 2 people. The objects are arranged in the scene.",
+   "examples": "Objects detected in the photo: 8 suitcases, 2 people. The image shows two people standing beside a stack of eight suitcases, likely preparing to travel. The suitcases are neatly arranged, suggesting an organized departure.",
+   "positions": "A bustling travel scene unfolds with eight suitcases arranged in a semi\u2011circular pattern: a medium suitcase sits at the top center, another medium at the center, and a small one at the top left. Three small suitcases cluster on the left side, one small on the middle right, and a small one at the center, while two people\u2014both small and positioned at the top left\u2014watch the arrangement. The composition conveys a lively, organized chaos typical of a busy airport departure.",
+   "combined": "The photo shows two people and eight suitcases arranged across the scene. Suitcase 1 is at the top center, medium in size, while suitcase 2 sits in the center, also medium; suitcase 3 is small at the top left, and suitcase 4 is small on the middle left; suitcase 5 is another small item on the middle left, and suitcase 6 is small in the center; suitcase 7 is medium in the center, and suitcase 8 is small on the middle right. The two people, both small, are positioned at the top left."
+  }
+ },
+ "000000027696.jpg": {
+  "objects": [
+   {
+    "label": "pizza",
+    "confidence": 0.927743673324585,
+    "box": {
+     "left": 0.029737234115600586,
+     "top": 0.09456992149353027,
+     "right": 0.9267027378082275,
+     "bottom": 0.916488528251648
+    }
+   },
+   {
+    "label": "fork",
+    "confidence": 0.8154119849205017,
+    "box": {
+     "left": 0.5765202939510345,
+     "top": 0.003833293914794922,
+     "right": 0.6552025377750397,
+     "bottom": 0.12965205311775208
+    }
+   },
+   {
+    "label": "dining table",
+    "confidence": 0.730018675327301,
+    "box": {
+     "left": 0.00018537044525146484,
+     "top": 0.08127260208129883,
+     "right": 0.9993315935134888,
+     "bottom": 0.9939959049224854
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.6900879144668579,
+    "box": {
+     "left": 0.15865886211395264,
+     "top": 0.0007577836513519287,
+     "right": 0.532508134841919,
+     "bottom": 0.16330386698246002
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.579639732837677,
+    "box": {
+     "left": 0.0005092024803161621,
+     "top": 0.0005798637866973877,
+     "right": 0.5335659384727478,
+     "bottom": 0.17106372117996216
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A couple sits at a dining table, each holding a fork poised over a large pizza that sits in the center. The warm, golden crust glows against the table\u2019s surface, while the couple\u2019s relaxed poses suggest a casual, shared meal. The scene captures a simple, inviting moment of togetherness.",
+   "strict": "The photo shows 2 people seated at a dining table. A pizza sits on the table, accompanied by 1 fork. The scene is centered around the table and the food.",
+   "examples": "Objects detected in the photo: 2 people, 1 pizza, 1 fork, 1 dining table. The image shows two people seated at a dining table, with a pizza placed in the center and a fork beside it. The setting appears casual, likely a home dining scene.",
+   "positions": "A large pizza sits in the center of a spacious dining table, with a small fork positioned just above it at the top center. Two people stand near the table: one in the middle of the top row and another on the top left, both of medium size, watching the pizza. The scene is set in a bright, well\u2011lit dining area where the table dominates the foreground.",
+   "combined": "Two people sit at a large dining table in the center of the scene. A large pizza sits in the middle of the table, while a small fork is positioned at the top center above the pizza. One person is located at the top center, and the other is at the top left, both medium in size."
+  }
+ },
+ "000000043581.jpg": {
+  "objects": [
+   {
+    "label": "pizza",
+    "confidence": 0.9512337446212769,
+    "box": {
+     "left": 0.2855924367904663,
+     "top": 0.44417618215084076,
+     "right": 0.9679034948348999,
+     "bottom": 0.8790699392557144
+    }
+   },
+   {
+    "label": "dining table",
+    "confidence": 0.8125830292701721,
+    "box": {
+     "left": 0.00031578540802001953,
+     "top": 0.15542054176330566,
+     "right": 0.9991767406463623,
+     "bottom": 0.9881505966186523
+    }
+   },
+   {
+    "label": "bottle",
+    "confidence": 0.7905282378196716,
+    "box": {
+     "left": 0.4007243514060974,
+     "top": 0.16555751860141754,
+     "right": 0.5410736203193665,
+     "bottom": 0.4641064256429672
+    }
+   },
+   {
+    "label": "fork",
+    "confidence": 0.5511447787284851,
+    "box": {
+     "left": 0.5666520893573761,
+     "top": 0.32621848583221436,
+     "right": 0.8886410892009735,
+     "bottom": 0.4028685688972473
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A steaming pizza sits at the center of a wooden dining table, its golden crust and bubbling cheese inviting a bite. A silver fork rests beside a clear bottle of wine, hinting at a casual yet inviting meal in progress. The warm lighting casts gentle shadows, creating a cozy, ready\u2011to\u2011enjoy atmosphere.",
+   "strict": "The photo shows a dining table with a pizza placed on it. A bottle sits next to the pizza, and a fork is positioned beside the bottle. All four items\u2014the pizza, dining table, bottle, and fork\u2014are visible in the frame.",
+   "examples": "The photo shows a dining table set with a single pizza in the center. A bottle and a fork are placed beside the pizza, suggesting a casual meal setting. The overall composition highlights the simple arrangement of food and tableware.",
+   "positions": "A large pizza sits at the center of a spacious dining table, dominating the scene. A small bottle rests just above the table\u2019s center, while a small fork is positioned on the middle right side, ready for use. The arrangement gives the impression of a casual, ready\u2011to\u2011eat setting.",
+   "combined": "The large pizza (1) sits in the center of the large dining table (2). A small bottle (3) is positioned at the top center, while a small fork (4) rests on the middle right side."
+  }
+ },
+ "000000052007.jpg": {
+  "objects": [
+   {
+    "label": "bus",
+    "confidence": 0.9346081614494324,
+    "box": {
+     "left": 0.1852070689201355,
+     "top": 0.09486901760101318,
+     "right": 0.6906805038452148,
+     "bottom": 0.6171073913574219
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.9196100234985352,
+    "box": {
+     "left": 0.6559632420539856,
+     "top": 0.40086640417575836,
+     "right": 0.7681229710578918,
+     "bottom": 0.6206437200307846
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.9009355306625366,
+    "box": {
+     "left": 0.7579426169395447,
+     "top": 0.3663281202316284,
+     "right": 0.8611389994621277,
+     "bottom": 0.6717222929000854
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.866388738155365,
+    "box": {
+     "left": 0.4422890543937683,
+     "top": 0.38797061145305634,
+     "right": 0.5366171002388,
+     "bottom": 0.4866724759340286
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.7934152483940125,
+    "box": {
+     "left": 0.3001530021429062,
+     "top": 0.3803371787071228,
+     "right": 0.39724256098270416,
+     "bottom": 0.4582594037055969
+    }
+   },
+   {
+    "label": "backpack",
+    "confidence": 0.5431521534919739,
+    "box": {
+     "left": 0.6966846287250519,
+     "top": 0.4279741793870926,
+     "right": 0.7691576182842255,
+     "bottom": 0.5185703486204147
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A group of four people stand beside a city bus, their backpacks resting on the curb. The bus, a bright blue model, is parked near a bustling street corner, with a few pedestrians passing by in the background. The scene captures a typical urban moment of commuters waiting for their ride.",
+   "strict": "The photo shows 4 people, 1 bus, and 1 backpack. The people are positioned around the bus, and the backpack is visible among them. No other objects are present.",
+   "examples": "Objects detected in the photo: 4 people, 1 bus, 1 backpack. The image shows four people standing beside a bus, one of them holding a backpack. The bus is parked at a curb, with the group looking toward the road.",
+   "positions": "A large bus dominates the center of the frame, its bright colors contrasting with the surrounding scenery. Four people stand near the bus\u2019s rear doors\u2014two on the right side and two in the middle\u2014each appearing small against the vehicle\u2019s scale. A backpack sits on the right side, tucked beside one of the figures, completing the modest group.",
+   "combined": "A large bus dominates the center of the frame. In the middle right, two small people stand beside a small backpack, while two other small people are positioned in the center. The arrangement places the bus at the middle, the two people and the backpack on the right side, and the remaining two people in the center."
+  }
+ },
+ "000000084362.jpg": {
+  "objects": [
+   {
+    "label": "cat",
+    "confidence": 0.899318277835846,
+    "box": {
+     "left": 0.4065621495246887,
+     "top": 0.5043141841888428,
+     "right": 0.8772737383842468,
+     "bottom": 0.9319056272506714
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.8975914716720581,
+    "box": {
+     "left": 0.5803097784519196,
+     "top": 0.29625795781612396,
+     "right": 0.7520099580287933,
+     "bottom": 0.5574194341897964
+    }
+   },
+   {
+    "label": "tv",
+    "confidence": 0.887293815612793,
+    "box": {
+     "left": 0.8362348079681396,
+     "top": 0.0016523301601409912,
+     "right": 0.9996271133422852,
+     "bottom": 0.33466118574142456
+    }
+   },
+   {
+    "label": "couch",
+    "confidence": 0.7879814505577087,
+    "box": {
+     "left": 0.0010344386100769043,
+     "top": 0.5463631451129913,
+     "right": 0.9988535642623901,
+     "bottom": 0.9890517890453339
+    }
+   },
+   {
+    "label": "couch",
+    "confidence": 0.6026634573936462,
+    "box": {
+     "left": 0.000498354434967041,
+     "top": 0.23568874597549438,
+     "right": 0.3103346824645996,
+     "bottom": 0.8069272637367249
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A cozy living room features two plush couches arranged around a large flat\u2011screen TV. A curious cat lounges on one sofa while a person sits on the other, watching the screen and enjoying the relaxed atmosphere. The scene captures a comfortable, everyday moment of leisure.",
+   "strict": "The photo shows 2 couches, 1 cat, 1 person, and 1 tv. The person sits on one of the couches while the cat is nearby. The tv is positioned on a stand or wall in the background.",
+   "examples": "The photo shows a cozy living room with two couches arranged side by side. A person sits on one couch while a cat lounges nearby, and a TV is mounted on the wall opposite. The scene conveys a relaxed, comfortable atmosphere.",
+   "positions": "A small person sits in the middle of a room, their figure framed by a large couch at the bottom center and a medium couch to the middle left. A medium\u2011sized cat lounges at the bottom center, while a medium TV sits on the top right corner, completing the cozy living\u2011room scene. The arrangement gives a balanced, relaxed feel to the space.",
+   "combined": "A medium cat sits at the bottom center of the scene, while a small person stands in the center. A medium TV occupies the top right corner, and two couches are present: a large one also at the bottom center and a medium one on the middle left. The arrangement places the cat and the large couch together at the bottom, the person centrally, the medium couch slightly left, and the TV up high on the right."
+  }
+ },
+ "000000124277.jpg": {
+  "objects": [
+   {
+    "label": "train",
+    "confidence": 0.9380536675453186,
+    "box": {
+     "left": 0.4541396498680115,
+     "top": 0.27899986505508423,
+     "right": 0.9527063965797424,
+     "bottom": 0.8068020939826965
+    }
+   },
+   {
+    "label": "car",
+    "confidence": 0.7353821992874146,
+    "box": {
+     "left": 0.6739603877067566,
+     "top": 0.37816570699214935,
+     "right": 0.7053965926170349,
+     "bottom": 0.41129113733768463
+    }
+   },
+   {
+    "label": "car",
+    "confidence": 0.6067220568656921,
+    "box": {
+     "left": 0.8377431631088257,
+     "top": 0.4119119793176651,
+     "right": 0.8676261901855469,
+     "bottom": 0.44119857251644135
+    }
+   },
+   {
+    "label": "car",
+    "confidence": 0.5975939631462097,
+    "box": {
+     "left": 0.7907101213932037,
+     "top": 0.6236173808574677,
+     "right": 0.8290909230709076,
+     "bottom": 0.652511864900589
+    }
+   },
+   {
+    "label": "car",
+    "confidence": 0.5351241827011108,
+    "box": {
+     "left": 0.9240345358848572,
+     "top": 0.6235851645469666,
+     "right": 0.9506068825721741,
+     "bottom": 0.6571177840232849
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A bustling commuter scene unfolds on a city street, where four sleek cars line up at a traffic light while a long train pulls into a nearby station. The cars, ranging from a silver sedan to a bright red SUV, are parked side by side, their windows reflecting the surrounding skyscrapers. In the background, the train\u2019s polished steel carriages glint under the midday sun, hinting at the rush of passengers about to board.",
+   "strict": "The photo contains four cars and one train. The cars are positioned in front of the train, which is visible in the background. No other objects are present.",
+   "examples": "Objects detected in the photo: 4 cars, 1 train. The image shows a bustling scene on a railway crossing, with a single train barreling through the center while four cars are parked or moving along the adjacent road. The vehicles create a dynamic contrast between the speed of the train and the stationary or slower-moving cars.",
+   "positions": "A large train dominates the middle\u2011right side of the frame, its sleek metal body stretching across the scene. Four small cars cluster nearby, all positioned to the right of the train, creating a compact, bustling composition. The overall layout emphasizes the contrast between the train\u2019s imposing size and the cars\u2019 modest scale.",
+   "combined": "In the photo, a large train sits in the middle right, surrounded by four small cars also positioned in the middle right."
+  }
+ },
+ "000000154718.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.919150710105896,
+    "box": {
+     "left": 0.0,
+     "top": 0.6543070077896118,
+     "right": 0.9978270530700684,
+     "bottom": 0.9918736219406128
+    }
+   },
+   {
+    "label": "toilet",
+    "confidence": 0.9186518788337708,
+    "box": {
+     "left": 0.07151561975479126,
+     "top": 0.08440804481506348,
+     "right": 0.7917539477348328,
+     "bottom": 0.741225004196167
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A single person stands beside a modern white toilet in a small, well-lit bathroom. The person, wearing casual clothing, appears to be preparing to use the fixture, with a towel draped over a nearby hook. The space is clean and uncluttered, emphasizing the functionality of the room.",
+   "strict": "The photo shows 1 person and 1 toilet.",
+   "examples": "Objects detected in the photo: 1 person, 1 toilet. The image shows a single person standing near a toilet, likely in a restroom setting. The focus is on the person and the toilet, with minimal background detail.",
+   "positions": "A single person stands at the bottom center of the frame, occupying a large portion of the image. In the middle of the scene, a similarly large toilet dominates the background, creating a stark contrast between the human figure and the fixture. The composition emphasizes the juxtaposition of everyday life and mundane infrastructure.",
+   "combined": "A large person stands at the bottom center of the frame, while a large toilet occupies the center of the image."
+  }
+ },
+ "000000207306.jpg": {
+  "objects": [
+   {
+    "label": "teddy bear",
+    "confidence": 0.9494863152503967,
+    "box": {
+     "left": 0.12371671199798584,
+     "top": 0.3042570799589157,
+     "right": 0.7102460861206055,
+     "bottom": 0.7132145911455154
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.7607498168945312,
+    "box": {
+     "left": 0.2269097864627838,
+     "top": 0.3537959009408951,
+     "right": 0.2644408941268921,
+     "bottom": 0.4202529042959213
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.7292250394821167,
+    "box": {
+     "left": 0.9750753939151764,
+     "top": 0.3670506626367569,
+     "right": 0.9997890889644623,
+     "bottom": 0.44448529183864594
+    }
+   },
+   {
+    "label": "cup",
+    "confidence": 0.6908830404281616,
+    "box": {
+     "left": 0.269051730632782,
+     "top": 0.7025441825389862,
+     "right": 0.6515382528305054,
+     "bottom": 0.997665673494339
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A young child sits on a soft blanket, holding a plush teddy bear close to their chest, while a small cup rests beside them on the floor. The scene is bathed in warm, natural light, creating a cozy, intimate atmosphere. A second adult, perhaps a parent or caregiver, stands nearby, watching the child with a gentle smile.",
+   "strict": "The photo shows 2 people, a 1 teddy bear, and a 1 cup. No other objects are present.",
+   "examples": "Objects detected in the photo: 2 people, 1 teddy bear, 1 cup. The picture shows two people standing together, one holding a cup while the other gently cradles a teddy bear. The scene feels cozy and playful.",
+   "positions": "In the center of the frame sits a medium\u2011sized teddy bear, its plush fur catching the light. To the left and right of the bear, two small figures\u2014perhaps children\u2014stand side by side, their faces turned toward the toy. A medium cup rests at the bottom center, completing the cozy, playful composition.",
+   "combined": "In the center of the frame sits a medium teddy bear, flanked on the left by a small person and on the right by another small person. A medium cup rests at the bottom center of the scene. The arrangement places the bear in the middle, the two people on either side, and the cup below."
+  }
+ },
+ "000000217400.jpg": {
+  "objects": [
+   {
+    "label": "train",
+    "confidence": 0.9452672600746155,
+    "box": {
+     "left": 0.002343118190765381,
+     "top": 0.2743021249771118,
+     "right": 0.8432120680809021,
+     "bottom": 0.768258810043335
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A sleek, modern train glides along a set of gleaming tracks, its polished exterior reflecting the surrounding landscape. The scene captures the train in motion, with a hint of speed suggested by the blurred background of trees and distant hills. The overall composition emphasizes the streamlined design and the rhythmic symmetry of the rails beneath.",
+   "strict": "The photo contains a single object: a train (1). The image focuses solely on this train, with no other objects or elements present.",
+   "examples": "The photo features a single train, its sleek metal body glinting under the sky. The locomotive is positioned on a set of tracks, with a clear view of its wheels and front end, suggesting movement or a moment of pause. The background is a simple, unobtrusive landscape, keeping the focus entirely on the train.",
+   "positions": "A large train dominates the frame, positioned right in the center of the image. Its sleek, metallic exterior gleams under the bright sky, giving the scene a sense of motion and grandeur. The surrounding landscape is minimal, keeping all attention on the impressive locomotive.",
+   "combined": "A large train sits in the center of the frame."
+  }
+ },
+ "000000237316.jpg": {
+  "objects": [
+   {
+    "label": "toilet",
+    "confidence": 0.9170688986778259,
+    "box": {
+     "left": 0.169805645942688,
+     "top": 0.5179764032363892,
+     "right": 0.44594794511795044,
+     "bottom": 0.9597766399383545
+    }
+   },
+   {
+    "label": "sink",
+    "confidence": 0.7252278923988342,
+    "box": {
+     "left": 0.4262724220752716,
+     "top": 0.4814848452806473,
+     "right": 0.700060099363327,
+     "bottom": 0.5801026076078415
+    }
+   },
+   {
+    "label": "sink",
+    "confidence": 0.6219375729560852,
+    "box": {
+     "left": 0.42513662576675415,
+     "top": 0.48225533962249756,
+     "right": 0.7001715302467346,
+     "bottom": 0.8519769906997681
+    }
+   }
+  ],
+  "answers": {
+   "simple": "The photo shows a compact bathroom layout with two sinks side by side, each topped with a small countertop and a mirror. A toilet is positioned to the right of the sinks, separated by a modest wall. The overall design is functional and minimal, with neutral tiles and a single light fixture overhead.",
+   "strict": "The photo shows a small bathroom area. It contains two sinks and one toilet. No other objects are visible.",
+   "examples": "Objects detected in the photo: 2 sinks, 1 toilet. The image shows a compact bathroom layout with two sinks side by side, each with a faucet and a small countertop. A toilet is positioned to the right of the sinks, completing the functional space.",
+   "positions": "The photo shows a compact bathroom layout with a medium-sized toilet positioned at the bottom left corner. In the center, a small sink sits on a countertop, while a medium-sized sink is located at the bottom center, creating a balanced arrangement of fixtures. The overall scene is functional and neatly organized.",
+   "combined": "In the photo, a medium-sized toilet sits in the bottom left corner. A small sink is positioned in the center, while a medium-sized sink occupies the bottom center. The arrangement places the toilet and the larger sink near the lower part of the scene, with the smaller sink centered above them."
+  }
+ },
+ "000000252219.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.9563396573066711,
+    "box": {
+     "left": 0.7944531440734863,
+     "top": 0.4005257785320282,
+     "right": 0.9900052547454834,
+     "bottom": 0.9007103741168976
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.9543411135673523,
+    "box": {
+     "left": 0.011659428477287292,
+     "top": 0.3899554908275604,
+     "right": 0.20544008910655975,
+     "bottom": 0.9217994511127472
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.9462599754333496,
+    "box": {
+     "left": 0.5099172294139862,
+     "top": 0.40438149869441986,
+     "right": 0.6215105354785919,
+     "bottom": 0.8717605024576187
+    }
+   },
+   {
+    "label": "umbrella",
+    "confidence": 0.828831136226654,
+    "box": {
+     "left": 0.8753344416618347,
+     "top": 0.20883014798164368,
+     "right": 0.9997356534004211,
+     "bottom": 0.3709545433521271
+    }
+   },
+   {
+    "label": "traffic light",
+    "confidence": 0.8196811079978943,
+    "box": {
+     "left": 0.528504878282547,
+     "top": 0.10460225492715836,
+     "right": 0.6251132190227509,
+     "bottom": 0.24377670139074326
+    }
+   },
+   {
+    "label": "backpack",
+    "confidence": 0.5792722105979919,
+    "box": {
+     "left": 0.3807595670223236,
+     "top": 0.5304790735244751,
+     "right": 0.4887600839138031,
+     "bottom": 0.6962283849716187
+    }
+   }
+  ],
+  "answers": {
+   "simple": "Three people stand near a traffic light, each holding a backpack, while one of them holds a bright umbrella. The traffic light glows red, casting a subtle glow on the surrounding street. The scene captures a quiet moment of urban life, with the umbrella offering a splash of color against the muted city backdrop.",
+   "strict": "The photo shows 3 people, 1 umbrella, 1 traffic light, and 1 backpack. The people are positioned near the traffic light, and the umbrella is held by one of them. The backpack is visible in the scene.",
+   "examples": "Objects detected in the photo: 3 people, 1 umbrella, 1 traffic light, 1 backpack. Three people stand near a traffic light, one holding an umbrella while the others carry backpacks. The scene captures a brief moment of urban life.",
+   "positions": "Three medium\u2011sized people stand in the center of the frame, one on the left, one on the right, and one directly in the middle. A small umbrella is tucked into the top right corner, while a small traffic light hangs above the center of the scene. A small backpack rests beside the central figure, completing the composition.",
+   "combined": "Three people stand in the middle of the frame, one on the right, one on the left, and one centered, all of medium size. A small umbrella is positioned in the top right corner, while a small traffic light sits in the top center. A small backpack is located at the center of the scene."
+  }
+ },
+ "000000257370.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.9682399034500122,
+    "box": {
+     "left": 0.000885009765625,
+     "top": 0.10168468952178955,
+     "right": 0.291492223739624,
+     "bottom": 0.9904576539993286
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.942201554775238,
+    "box": {
+     "left": 0.7705243825912476,
+     "top": 0.11898529529571533,
+     "right": 0.9998843669891357,
+     "bottom": 0.9901889562606812
+    }
+   },
+   {
+    "label": "tv",
+    "confidence": 0.9382883906364441,
+    "box": {
+     "left": 0.42893779277801514,
+     "top": 0.32552920281887054,
+     "right": 0.9598127603530884,
+     "bottom": 0.7061691433191299
+    }
+   },
+   {
+    "label": "potted plant",
+    "confidence": 0.8754671216011047,
+    "box": {
+     "left": 0.7886928617954254,
+     "top": 0.03372377157211304,
+     "right": 0.9135662019252777,
+     "bottom": 0.28763070702552795
+    }
+   },
+   {
+    "label": "remote",
+    "confidence": 0.8467997312545776,
+    "box": {
+     "left": 0.17788609862327576,
+     "top": 0.36326487362384796,
+     "right": 0.20634055137634277,
+     "bottom": 0.47121982276439667
+    }
+   },
+   {
+    "label": "potted plant",
+    "confidence": 0.831054151058197,
+    "box": {
+     "left": 0.8296210467815399,
+     "top": 0.18447232246398926,
+     "right": 0.9117944538593292,
+     "bottom": 0.2872556746006012
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.7614237070083618,
+    "box": {
+     "left": 0.5840995609760284,
+     "top": 0.3547005355358124,
+     "right": 0.6429226100444794,
+     "bottom": 0.6462266743183136
+    }
+   },
+   {
+    "label": "remote",
+    "confidence": 0.5878733992576599,
+    "box": {
+     "left": 0.6821264326572418,
+     "top": 0.6206798553466797,
+     "right": 0.7242740094661713,
+     "bottom": 0.6451669931411743
+    }
+   },
+   {
+    "label": "book",
+    "confidence": 0.5785648226737976,
+    "box": {
+     "left": 0.21920651197433472,
+     "top": 0.6464166641235352,
+     "right": 0.28843218088150024,
+     "bottom": 0.6764684915542603
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A cozy living room scene shows three people gathered around a TV, each holding a remote. Two potted plants add a touch of greenery to the background, while a book lies open on a nearby table, hinting at a relaxed evening of entertainment and conversation. The overall vibe is warm and inviting, blending technology with natural elements.",
+   "strict": "Three people are present in the photo, along with two potted plants, two remotes, one TV, and one book. The objects are arranged in a domestic setting. The composition includes the listed items without additional details.",
+   "examples": "The photo shows a living room scene with three people standing or sitting near a TV. Two potted plants sit on either side of the TV, and two remote controls lie on the coffee table. A book is also visible on the table, adding a casual, relaxed vibe to the setting.",
+   "positions": "A small book sits on a middle\u2011left surface, with a remote beside it, while a larger person stands to the middle left. In the middle right, a medium\u2011sized TV dominates the scene, flanked by a medium\u2011sized person and a small remote. Two tiny potted plants rest at the top right, completing the arrangement.",
+   "combined": "Three people appear in the photo: one large figure on the middle left, a medium figure on the middle right, and a small figure at the center. Two potted plants are positioned at the top right, each small. On the middle left sits a small remote and a small book, while on the middle right a medium TV and a small remote are present."
+  }
+ },
+ "000000309484.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.7639926075935364,
+    "box": {
+     "left": 0.0008963346481323242,
+     "top": 0.002263188362121582,
+     "right": 1.0,
+     "bottom": 0.989018440246582
+    }
+   },
+   {
+    "label": "banana",
+    "confidence": 0.6015182137489319,
+    "box": {
+     "left": 0.7441414296627045,
+     "top": 0.2189013957977295,
+     "right": 0.9803229868412018,
+     "bottom": 0.414121150970459
+    }
+   },
+   {
+    "label": "toothbrush",
+    "confidence": 0.5326827168464661,
+    "box": {
+     "left": 0.3336220383644104,
+     "top": 0.3344504237174988,
+     "right": 0.962230384349823,
+     "bottom": 0.4498137831687927
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A single person stands in a bright, modern bathroom, holding a banana in one hand while a toothbrush rests in the other. The scene captures a quirky juxtaposition of everyday items, with the banana\u2019s yellow peel contrasting against the clean white tiles and the toothbrush\u2019s pastel color. The person\u2019s relaxed posture suggests a playful moment of routine or a humorous snapshot.",
+   "strict": "A single person stands in the frame, holding a banana in one hand and a toothbrush in the other. The person is the only figure present, and the banana and toothbrush are the only objects detected. No additional elements are described.",
+   "examples": "The photo shows a single person holding a banana in one hand while a toothbrush rests on a nearby surface. The setting appears to be a kitchen or bathroom, with simple lighting and a neutral background. The focus is on the juxtaposition of the everyday items in the person's hands.",
+   "positions": "A large person stands in the center of the frame, their silhouette filling most of the space. A small banana peeks from the top right corner, adding a splash of yellow, while a medium-sized toothbrush sits just below the person\u2019s center, slightly to the left, creating a playful contrast. The composition balances the human figure with the quirky objects in a simple, eye\u2011catching arrangement.",
+   "combined": "A large person stands in the center of the frame, holding a medium toothbrush. A small banana is positioned in the top right corner. The toothbrush is centered, slightly smaller than the person."
+  }
+ },
+ "000000344100.jpg": {
+  "objects": [
+   {
+    "label": "cup",
+    "confidence": 0.9470483064651489,
+    "box": {
+     "left": 0.13356343656778336,
+     "top": 0.3069164752960205,
+     "right": 0.26726510375738144,
+     "bottom": 0.5756916999816895
+    }
+   },
+   {
+    "label": "sandwich",
+    "confidence": 0.8201602697372437,
+    "box": {
+     "left": 0.6102035045623779,
+     "top": 0.4441000521183014,
+     "right": 0.7902175188064575,
+     "bottom": 0.6994934976100922
+    }
+   },
+   {
+    "label": "laptop",
+    "confidence": 0.7635213732719421,
+    "box": {
+     "left": 0.0002448856830596924,
+     "top": 0.0015450119972229004,
+     "right": 0.12080729007720947,
+     "bottom": 0.252017617225647
+    }
+   },
+   {
+    "label": "dining table",
+    "confidence": 0.723226010799408,
+    "box": {
+     "left": 0.00019061565399169922,
+     "top": 0.022069305181503296,
+     "right": 0.999182939529419,
+     "bottom": 0.9859088957309723
+    }
+   },
+   {
+    "label": "spoon",
+    "confidence": 0.6825194954872131,
+    "box": {
+     "left": 0.22250032424926758,
+     "top": 0.2506852298974991,
+     "right": 0.26716548204421997,
+     "bottom": 0.3859839290380478
+    }
+   },
+   {
+    "label": "handbag",
+    "confidence": 0.6272379755973816,
+    "box": {
+     "left": 0.16297867894172668,
+     "top": 0.000899970531463623,
+     "right": 0.301340788602829,
+     "bottom": 0.21857628226280212
+    }
+   },
+   {
+    "label": "bottle",
+    "confidence": 0.5786121487617493,
+    "box": {
+     "left": 0.8580071926116943,
+     "top": 0.0660715103149414,
+     "right": 0.999587893486023,
+     "bottom": 0.47353726625442505
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A laptop sits open on a dining table, its screen glowing softly. Near it, a sandwich and a cup of coffee rest beside a small spoon, while a handbag and a water bottle are casually placed on the edge of the table. The scene feels like a relaxed, impromptu work\u2011and\u2011dine setup.",
+   "strict": "The photo shows a dining table with a cup, a sandwich, a laptop, a spoon, a handbag, and a bottle placed on it. Each item is numbered: 1 cup, 1 sandwich, 1 laptop, 1 dining table, 1 spoon, 1 handbag, 1 bottle. No other objects are present.",
+   "examples": "The photo shows a dining table with a laptop open on one side, a sandwich placed beside it, and a cup of beverage next to a spoon. A handbag and a bottle are also visible on the table, completing the scene.",
+   "positions": "A small laptop and a spoon sit on the left side of a large dining table, while a handbag rests beside them. In the middle of the table, a cup and a sandwich occupy the left and right halves respectively, both small in size. A medium bottle is positioned on the top right corner, completing the scene.",
+   "combined": "A small cup sits in the middle left of a large dining table, while a small sandwich rests in the middle right. A small laptop, a small spoon, and a small handbag are positioned together in the top left corner, and a medium bottle occupies the top right. The dining table dominates the scene, with the other items arranged around it."
+  }
+ },
+ "000000383339.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.8020401000976562,
+    "box": {
+     "left": 0.39210057258605957,
+     "top": 0.6842450797557831,
+     "right": 0.42402511835098267,
+     "bottom": 0.747529536485672
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.655733585357666,
+    "box": {
+     "left": 0.21138396114110947,
+     "top": 0.6989379227161407,
+     "right": 0.21685907989740372,
+     "bottom": 0.7145240008831024
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.5055890083312988,
+    "box": {
+     "left": 0.5471186637878418,
+     "top": 0.6011565029621124,
+     "right": 0.5575839281082153,
+     "bottom": 0.6206516921520233
+    }
+   }
+  ],
+  "answers": {
+   "simple": "Three people stand together in a bright, outdoor setting, their faces turned toward the camera. One person, wearing a blue jacket, smiles warmly while the others, in casual attire, look on with relaxed expressions. The background hints at a green park or garden, adding a natural, airy feel to the scene.",
+   "strict": "There are 3 people.",
+   "examples": "Three people are captured in the photo, standing close together. Their expressions and posture suggest a casual gathering, with one person slightly leaning toward the others. The background is blurred, keeping the focus on the trio.",
+   "positions": "Three people are captured in a small, close\u2011up frame. One stands at the bottom center, another at the bottom left, and a third occupies the center of the image, all appearing small and evenly spaced. The composition gives a balanced, intimate feel.",
+   "combined": "Three people are visible in the image. Person 1 is positioned at the bottom center, while person 2 is at the bottom left; both are small in size. Person 3 occupies the center of the frame, also small."
+  }
+ },
+ "000000476415.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.9500069618225098,
+    "box": {
+     "left": 0.13649094104766846,
+     "top": 0.006078600883483887,
+     "right": 0.9999064207077026,
+     "bottom": 0.9897273778915405
+    }
+   },
+   {
+    "label": "tie",
+    "confidence": 0.946500301361084,
+    "box": {
+     "left": 0.49892276525497437,
+     "top": 0.045748233795166016,
+     "right": 0.7002280354499817,
+     "bottom": 0.7380589246749878
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A lone individual stands in the frame, wearing a crisp, dark suit and a bright red tie that adds a splash of color to the otherwise monochrome attire. The person\u2019s posture is relaxed yet confident, with one hand casually tucked into a pocket while the other holds a small, subtle accessory. The background is neutral, keeping the focus entirely on the stylish ensemble.",
+   "strict": "A photo shows 1 person standing in front of a neutral background. The person is wearing 1 tie. No other objects or details are present.",
+   "examples": "A single person stands in the frame, wearing a neatly tied necktie. The focus is on the person's upper body, with the tie prominently displayed against a neutral background. The overall composition highlights the formal attire of the individual.",
+   "positions": "A single person stands in the center of the frame, occupying most of the space. In the middle of their torso, a medium\u2011sized tie hangs neatly, adding a splash of color to the otherwise plain composition. The overall effect is a focused, minimalist portrait that highlights the subject and their accessory.",
+   "combined": "A large person stands in the center of the frame, holding a medium tie that also occupies the center. The tie is positioned directly in front of the person, creating a balanced composition."
+  }
+ },
+ "000000579321.jpg": {
+  "objects": [
+   {
+    "label": "dog",
+    "confidence": 0.8973767757415771,
+    "box": {
+     "left": 0.3283633589744568,
+     "top": 0.14129400253295898,
+     "right": 0.991892397403717,
+     "bottom": 0.6681110858917236
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.8643168210983276,
+    "box": {
+     "left": 0.15141713619232178,
+     "top": 0.0013942122459411621,
+     "right": 0.5281811952590942,
+     "bottom": 0.434028685092926
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A cheerful dog sits beside a smiling person on a sunny sidewalk. The person, wearing a light jacket, gently pats the dog\u2019s fur while a few leaves drift around them, creating a relaxed, outdoor vibe. The background shows a quiet street lined with trees, adding a touch of natural scenery to the friendly scene.",
+   "strict": "1 dog, 1 person.",
+   "examples": "Objects detected in the photo: 1 dog, 1 person. A person is standing beside a friendly dog, both looking directly at the camera. The scene captures a warm, casual moment between human and pet.",
+   "positions": "A medium\u2011sized person stands at the top center of the frame, looking down toward a large dog that dominates the center of the photo. The dog\u2019s presence fills the middle portion of the image, creating a strong focal point, while the person\u2019s upright posture adds a sense of scale and perspective. The composition balances the two subjects, drawing the viewer\u2019s eye from the human figure to the canine companion.",
+   "combined": "A large dog sits in the center of the frame, while a medium-sized person stands above it at the top center. The dog dominates the scene, with the person positioned directly above it."
+  }
+ }
+}

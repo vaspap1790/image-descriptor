@@ -13,19 +13,26 @@ from image_descriptor.config import Settings
 from image_descriptor.describer import ImageDescriber
 from image_descriptor.errors import ImageDescriptorError
 from image_descriptor.factory import LLM_TIMEOUT, build_describer
-from image_descriptor.prompts import list_objects
+from image_descriptor.prompts import DEFAULT_STYLE, PROMPT_STYLES, list_objects
 
 
 def main(arguments: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="image-descriptor", description=__doc__)
     parser.add_argument("photos", nargs="+", type=Path, help="JPEG, PNG or WebP files")
-    photos: list[Path] = parser.parse_args(arguments).photos
+    parser.add_argument(
+        "--prompt",
+        choices=PROMPT_STYLES,
+        default=DEFAULT_STYLE,
+        help="how to ask the language model",
+    )
+    options = parser.parse_args(arguments)
+    photos: list[Path] = options.photos
 
     load_dotenv(Path(".env"))
     try:
         settings = Settings.from_env(os.environ)
         with httpx.Client(timeout=LLM_TIMEOUT) as client:
-            describer = build_describer(settings, client)
+            describer = build_describer(settings, client, PROMPT_STYLES[options.prompt])
             results = [describe_file(describer, photo) for photo in photos]
     except ImageDescriptorError as error:
         print(f"Error: {error}", file=sys.stderr)
