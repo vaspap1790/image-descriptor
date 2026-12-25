@@ -1,0 +1,95 @@
+{
+  "photos": 200,
+  "detectors": {
+    "nano": {
+      "seconds_per_photo": 0.107,
+      "thresholds": {
+        "0.3": {
+          "correct": 1011,
+          "wrong": 1639,
+          "missed": 422,
+          "precision": 0.382,
+          "recall": 0.706,
+          "f1": 0.495
+        },
+        "0.4": {
+          "correct": 920,
+          "wrong": 699,
+          "missed": 513,
+          "precision": 0.568,
+          "recall": 0.642,
+          "f1": 0.603
+        },
+        "0.5": {
+          "correct": 809,
+          "wrong": 324,
+          "missed": 624,
+          "precision": 0.714,
+          "recall": 0.565,
+          "f1": 0.631
+        },
+        "0.6": {
+          "correct": 697,
+          "wrong": 169,
+          "missed": 736,
+          "precision": 0.805,
+          "recall": 0.486,
+          "f1": 0.606
+        },
+        "0.7": {
+          "correct": 571,
+          "wrong": 76,
+          "missed": 862,
+          "precision": 0.883,
+          "recall": 0.398,
+          "f1": 0.549
+        }
+      }
+    },
+    "small": {
+      "seconds_per_photo": 0.321,
+      "thresholds": {
+        "0.3": {
+          "correct": 1093,
+          "wrong": 1691,
+          "missed": 340,
+          "precision": 0.393,
+          "recall": 0.763,
+          "f1": 0.518
+        },
+        "0.4": {
+          "correct": 1004,
+          "wrong": 774,
+          "missed": 429,
+          "precision": 0.565,
+          "recall": 0.701,
+          "f1": 0.625
+        },
+        "0.5": {
+          "correct": 896,
+          "wrong": 366,
+          "missed": 537,
+          "precision": 0.71,
+          "recall": 0.625,
+          "f1": 0.665
+        },
+        "0.6": {
+          "correct": 777,
+          "wrong": 201,
+          "missed": 656,
+          "precision": 0.794,
+          "recall": 0.542,
+          "f1": 0.645
+        },
+        "0.7": {
+          "correct": 648,
+          "wrong": 94,
+          "missed": 785,
+          "precision": 0.873,
+          "recall": 0.452,
+          "f1": 0.596
+        }
+      }
+    }
+  }
+}

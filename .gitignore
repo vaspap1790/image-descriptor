@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Downloaded model files
+models/
+
+# System
+.DS_Store
+
+# Photos downloaded for the evaluation
+data/
