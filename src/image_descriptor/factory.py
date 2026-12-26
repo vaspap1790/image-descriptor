@@ -1,5 +1,7 @@
 """Connects the real parts of the application."""
 
+from pathlib import Path
+
 import httpx
 
 from image_descriptor.config import Settings
@@ -13,10 +15,13 @@ LLM_TIMEOUT = httpx.Timeout(20.0, connect=5.0)
 DOWNLOAD_TIMEOUT = httpx.Timeout(60.0, connect=10.0)
 
 
-def build_detector(settings: Settings) -> DFineDetector:
+def download_detector(models_dir: Path) -> Path:
     with httpx.Client(timeout=DOWNLOAD_TIMEOUT, follow_redirects=True) as client:
-        path = ensure_model(DFINE_SMALL, settings.models_dir, client)
-    return DFineDetector.from_file(path)
+        return ensure_model(DFINE_SMALL, models_dir, client)
+
+
+def build_detector(settings: Settings) -> DFineDetector:
+    return DFineDetector.from_file(download_detector(settings.models_dir))
 
 
 def build_language_model(settings: Settings, client: httpx.Client) -> ChatCompletionsModel:

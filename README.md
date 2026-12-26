@@ -33,8 +33,9 @@ The first run downloads the detector (42 MB) and checks its SHA-256 checksum.
 | `LLM_BASE_URL` | Any OpenAI-compatible service | Groq |
 | `MODELS_DIR` | Folder of the detector file | `models` |
 
-The page also reads `HOST` (default `127.0.0.1`), `PORT` (default `8000`) and `SECRET_KEY`
-(random at every start if missing).
+The page also reads `HOST` (default `127.0.0.1`), `PORT` (default `8000`), `SECRET_KEY`
+(random at every start if missing) and `VISITOR_IP_HEADER` (only behind a proxy: the header with
+the visitor's address).
 
 On the command line, choose how the language model is asked with `--prompt`: `simple`,
 `strict` (rules against inventing), `examples` (model answers to imitate), `positions` (place
@@ -52,6 +53,18 @@ and size of each object) or `combined` (rules and positions, the default).
 Two steps let the page show the objects while the text is being written, and repeat only the
 text if the language model is busy. The server stores no photo. The signature stops visitors
 from sending their own text to the language model.
+
+## Put it online
+
+[`render.yaml`](render.yaml) describes a free web service on [Render](https://render.com):
+
+1. In the Render dashboard choose **New > Blueprint** and connect this repository.
+2. Paste your Groq key when Render asks for `GROQ_API_KEY`. Render creates `SECRET_KEY` itself.
+3. Open the address that Render shows when the service is live.
+
+Every push to `main` deploys again. The free server sleeps after 15 minutes without visitors; the
+next visit then waits about a minute. It has a tenth of a processor, so one photo needs several
+seconds.
 
 ## Check the code
 

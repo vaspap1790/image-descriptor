@@ -37,12 +37,20 @@ def client(
     detector: Any = None,
     allowed: int = 100,
     key: str = "key",
+    visitor_header: str | None = None,
 ) -> FlaskClient:
     describer = ImageDescriber(
         detector or FakeDetector(*objects), language_model or FakeLanguageModel(), simple_prompt
     )
     limiter = RequestLimiter(allowed, 60)
-    return create_app(describer, secret_key=key, limiter=limiter, queue_seconds=0.05).test_client()
+    app = create_app(
+        describer,
+        secret_key=key,
+        limiter=limiter,
+        queue_seconds=0.05,
+        visitor_header=visitor_header,
+    )
+    return app.test_client()
 
 
 def send_photo(browser: FlaskClient, data: bytes | None = None) -> TestResponse:
@@ -138,6 +146,27 @@ def test_each_visitor_has_a_limit() -> None:
     browser = client(allowed=1)
     assert send_photo(browser).status_code == 200
     assert send_photo(browser).status_code == 429
+
+
+def statuses(browser: FlaskClient, *addresses: str) -> list[int]:
+    return [
+        browser.post("/photos", headers={"CF-Connecting-IP": address}).status_code
+        for address in addresses
+    ]
+
+
+def test_visitors_behind_a_proxy_have_separate_limits() -> None:
+    browser = client(allowed=1, visitor_header="CF-Connecting-IP")
+    assert statuses(browser, "1.1.1.1", "2.2.2.2", "1.1.1.1") == [400, 400, 429]
+
+
+def test_address_header_is_ignored_without_a_proxy() -> None:
+    assert statuses(client(allowed=1), "1.1.1.1", "2.2.2.2") == [400, 429]
+
+
+def test_text_that_is_not_an_address_does_not_avoid_the_limit() -> None:
+    browser = client(allowed=1, visitor_header="CF-Connecting-IP")
+    assert statuses(browser, "first", "second") == [400, 429]
 
 
 def test_photo_does_not_wait_forever_for_another_one() -> None:

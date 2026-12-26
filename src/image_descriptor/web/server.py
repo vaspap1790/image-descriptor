@@ -36,6 +36,7 @@ def main() -> None:
                 # A new key at every start only makes unfinished photos expire.
                 secret_key=os.environ.get("SECRET_KEY") or secrets.token_hex(32),
                 limiter=RequestLimiter(REQUESTS_PER_VISITOR, PERIOD_SECONDS),
+                visitor_header=os.environ.get("VISITOR_IP_HEADER", "").strip() or None,
             )
             print(f"Open http://{host}:{port} (press Ctrl+C to stop)", flush=True)
             waitress.serve(app, host=host, port=port, threads=THREADS)

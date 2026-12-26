@@ -3,6 +3,7 @@
 import logging
 import threading
 from http import HTTPStatus
+from ipaddress import ip_address
 
 from flask import Flask, Response, jsonify, render_template, request
 from werkzeug.exceptions import HTTPException, RequestEntityTooLarge
@@ -58,7 +59,13 @@ def create_app(
     secret_key: str,
     limiter: RequestLimiter,
     queue_seconds: float = LONGEST_QUEUE_SECONDS,
+    visitor_header: str | None = None,
 ) -> Flask:
+    """Build the application.
+
+    Behind a proxy every request seems to come from the proxy. Then visitor_header names
+    the header with the visitor's address; use one that the proxy always overwrites.
+    """
     app = Flask(__name__)
     app.config["MAX_CONTENT_LENGTH"] = MAX_REQUEST_BYTES
     tickets = TicketOffice(secret_key)
@@ -75,7 +82,7 @@ def create_app(
 
     @app.post("/photos")
     def find_objects() -> Response:
-        _check_limit(limiter)
+        _check_limit(limiter, visitor_header)
         upload = request.files.get("photo")
         if upload is None:
             raise InvalidImageError("Choose a photo first.")
@@ -92,7 +99,7 @@ def create_app(
 
     @app.post("/descriptions")
     def write_description() -> Response:
-        _check_limit(limiter)
+        _check_limit(limiter, visitor_header)
         body = request.get_json(silent=True)
         objects = tickets.read(body.get("ticket") if isinstance(body, dict) else None)
         return jsonify(text=describer.write_text(objects).text)
@@ -108,9 +115,19 @@ def create_app(
     return app
 
 
-def _check_limit(limiter: RequestLimiter) -> None:
-    if not limiter.allows(request.remote_addr or "unknown"):
+def _check_limit(limiter: RequestLimiter, visitor_header: str | None) -> None:
+    if not limiter.allows(_visitor_address(visitor_header)):
         raise BusyError("You sent many photos in a short time. Try again in a few minutes.")
+
+
+def _visitor_address(header: str | None) -> str:
+    connected = request.remote_addr or "unknown"
+    if header is None:
+        return connected
+    try:
+        return str(ip_address(request.headers.get(header, "").strip()))
+    except ValueError:
+        return connected
 
 
 def _for_page(item: DetectedObject) -> dict[str, object]:

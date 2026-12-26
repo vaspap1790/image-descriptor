@@ -1,0 +1,25 @@
+# Describes the free web service on Render: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: glimpse
+    runtime: python
+    plan: free
+    region: frankfurt
+    # The detector becomes part of the build, so waking up needs no download.
+    buildCommand: uv sync --locked --no-dev && uv run --no-sync python -m image_descriptor.download_model
+    startCommand: uv run --no-sync image-descriptor-web
+    healthCheckPath: /health
+    envVars:
+      - key: UV_VERSION
+        value: 0.9.8
+      - key: HOST
+        value: 0.0.0.0
+      # Render's proxy writes the visitor's address here, for the limit of each visitor.
+      - key: VISITOR_IP_HEADER
+        value: CF-Connecting-IP
+      # Render creates this one, so signed photos survive a restart.
+      - key: SECRET_KEY
+        generateValue: true
+      # Render asks for the key in its own page; it is never in the repository.
+      - key: GROQ_API_KEY
+        sync: false
