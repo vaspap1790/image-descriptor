@@ -3,7 +3,7 @@
 Upload a photo; the application finds the objects in it and writes a short description.
 
 1. **Check the photo** (`images.py`): real JPEG, PNG or WebP content, size limits, turned upright.
-2. **Find the objects** (`detection.py`): D-FINE small, 80 everyday objects, runs locally with ONNX.
+2. **Find the objects** (`detection.py`): D-FINE small, 80 everyday objects, runs locally with ONNX. An object found twice (same kind, almost the same box) counts once.
 3. **Build the prompt** (`prompts.py`): for example "2 cats, 2 remotes, 1 couch".
 4. **Write the text** (`llm.py`): `gpt-oss-20b` through Groq's free API.
 
@@ -76,9 +76,22 @@ Asks every style about the same 20 photos (about 11 minutes, because of the free
 requests per minute). A stopped run continues where it was. Results go to `reports/prompts/`.
 
 ```bash
-uv run python -m image_descriptor.evaluation.run_prompts
+uv run python -m image_descriptor.evaluation.run_prompts design
 uv run python -m image_descriptor.evaluation.score_prompts
 ```
+
+## Evaluate the descriptions
+
+Uses 20 other photos and three styles, so that no photo helped to write the prompts.
+
+```bash
+uv run python -m image_descriptor.evaluation.run_prompts evaluation   # 60 requests, 7 minutes
+uv run python -m image_descriptor.evaluation.chair                    # invented and missed objects
+uv run python -m image_descriptor.evaluation.rate                     # score the texts yourself
+uv run python -m image_descriptor.evaluation.score_ratings            # average of your scores
+```
+
+The rating page hides which prompt wrote each text. Results go to `reports/evaluation/`.
 
 ## Credits
 

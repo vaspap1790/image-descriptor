@@ -6,8 +6,14 @@ import pytest
 from fakes import FakeDetector, FakeLanguageModel, found, photo_bytes
 from image_descriptor.detection import Box
 from image_descriptor.errors import LanguageModelBusyError
-from image_descriptor.evaluation.coco import LabelledObject, LabelledPhoto
-from image_descriptor.evaluation.run_prompts import choose_photos, collect_answers
+from image_descriptor.evaluation.coco import LabelledObject, LabelledPhoto, read_sample
+from image_descriptor.evaluation.run_prompts import (
+    DESIGN,
+    EVALUATION,
+    SAMPLE,
+    choose_photos,
+    collect_answers,
+)
 from image_descriptor.prompts import PROMPT_STYLES, Prompt
 
 
@@ -54,3 +60,11 @@ def test_photo_without_objects_is_not_sent(tmp_path: Path) -> None:
     photos = {"a.jpg": photo_bytes()}
     collect_answers(photos, FakeDetector(), language_model, PROMPT_STYLES, path, lambda: None)
     assert language_model.prompts == []
+
+
+def test_evaluation_photos_were_not_used_to_design_the_prompts() -> None:
+    photos = read_sample(SAMPLE)
+    design, evaluation = DESIGN.choose(photos), EVALUATION.choose(photos)
+    assert len(design) == len(evaluation) == 20
+    assert not {photo.name for photo in design} & {photo.name for photo in evaluation}
+    assert "000000579321.jpg" in {photo.name for photo in design}

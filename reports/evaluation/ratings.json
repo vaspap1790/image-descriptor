@@ -1,0 +1,172 @@
+{
+ "000000566436.jpg": {
+  "combined": {
+   "clarity": 5,
+   "coherence": 2,
+   "accuracy": 5
+  },
+  "strict": {
+   "clarity": 5,
+   "coherence": 4,
+   "accuracy": 3
+  },
+  "simple": {
+   "clarity": 5,
+   "coherence": 4,
+   "accuracy": 2
+  }
+ },
+ "000000402346.jpg": {
+  "strict": {
+   "accuracy": 2,
+   "coherence": 3,
+   "clarity": 4
+  },
+  "combined": {
+   "clarity": 4,
+   "coherence": 4,
+   "accuracy": 4
+  },
+  "simple": {
+   "clarity": 3,
+   "coherence": 2,
+   "accuracy": 2
+  }
+ },
+ "000000477805.jpg": {
+  "strict": {
+   "clarity": 5,
+   "coherence": 3,
+   "accuracy": 5
+  },
+  "simple": {
+   "clarity": 5,
+   "coherence": 4,
+   "accuracy": 5
+  },
+  "combined": {
+   "clarity": 5,
+   "coherence": 5,
+   "accuracy": 5
+  }
+ },
+ "000000539445.jpg": {
+  "simple": {
+   "accuracy": 2,
+   "coherence": 3,
+   "clarity": 3
+  },
+  "combined": {
+   "clarity": 3,
+   "accuracy": 2,
+   "coherence": 4
+  },
+  "strict": {
+   "accuracy": 2,
+   "coherence": 2,
+   "clarity": 3
+  }
+ },
+ "000000042102.jpg": {
+  "strict": {
+   "clarity": 4,
+   "coherence": 4,
+   "accuracy": 4
+  },
+  "simple": {
+   "accuracy": 3,
+   "coherence": 3,
+   "clarity": 4
+  },
+  "combined": {
+   "clarity": 4,
+   "coherence": 3,
+   "accuracy": 3
+  }
+ },
+ "000000513524.jpg": {
+  "simple": {
+   "accuracy": 2,
+   "coherence": 3,
+   "clarity": 3
+  },
+  "combined": {
+   "clarity": 4,
+   "coherence": 2,
+   "accuracy": 3
+  },
+  "strict": {
+   "clarity": 4,
+   "coherence": 2,
+   "accuracy": 4
+  }
+ },
+ "000000329080.jpg": {
+  "strict": {
+   "accuracy": 2,
+   "coherence": 3,
+   "clarity": 2
+  },
+  "simple": {
+   "accuracy": 2,
+   "coherence": 3,
+   "clarity": 3
+  },
+  "combined": {
+   "clarity": 4,
+   "coherence": 4,
+   "accuracy": 4
+  }
+ },
+ "000000508101.jpg": {
+  "simple": {
+   "accuracy": 2,
+   "coherence": 3,
+   "clarity": 3
+  },
+  "strict": {
+   "coherence": 2,
+   "clarity": 3,
+   "accuracy": 2
+  },
+  "combined": {
+   "coherence": 2,
+   "clarity": 3,
+   "accuracy": 2
+  }
+ },
+ "000000119233.jpg": {
+  "combined": {
+   "accuracy": 3,
+   "coherence": 4,
+   "clarity": 4
+  },
+  "simple": {
+   "accuracy": 2,
+   "coherence": 3,
+   "clarity": 3
+  },
+  "strict": {
+   "accuracy": 3,
+   "coherence": 4,
+   "clarity": 4
+  }
+ },
+ "000000416330.jpg": {
+  "simple": {
+   "accuracy": 2,
+   "coherence": 3,
+   "clarity": 3
+  },
+  "strict": {
+   "coherence": 2,
+   "clarity": 3,
+   "accuracy": 3
+  },
+  "combined": {
+   "coherence": 2,
+   "clarity": 3,
+   "accuracy": 4
+  }
+ }
+}

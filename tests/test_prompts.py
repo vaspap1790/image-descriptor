@@ -3,7 +3,13 @@ import pytest
 from fakes import found
 from image_descriptor.detection import Box
 from image_descriptor.labels import LABELS, count_phrase
-from image_descriptor.prompts import PROMPT_STYLES, describe_place, list_objects, simple_prompt
+from image_descriptor.prompts import (
+    PROMPT_STYLES,
+    describe_group,
+    describe_place,
+    list_objects,
+    simple_prompt,
+)
 
 
 @pytest.mark.parametrize(
@@ -63,3 +69,33 @@ def test_positions_are_listed_for_each_object() -> None:
 )
 def test_describe_place(box: Box, expected: str) -> None:
     assert describe_place(box) == expected
+
+
+LEFT, CENTER, RIGHT = Box(0, 0.4, 0.1, 0.6), Box(0.4, 0.4, 0.6, 0.6), Box(0.9, 0.4, 1, 0.6)
+TOP_LEFT, TOP_RIGHT, BOTTOM = Box(0, 0, 0.1, 0.1), Box(0.9, 0, 1, 0.1), Box(0.4, 0.9, 0.6, 1)
+
+
+@pytest.mark.parametrize(
+    ("boxes", "expected"),
+    [
+        ([LEFT], "on the left"),
+        ([BOTTOM], "at the bottom"),
+        ([TOP_LEFT, TOP_LEFT], "at the top left"),
+        ([Box(0, 0, 1, 1)], "in the center, filling much of the photo"),
+        ([RIGHT, LEFT, CENTER], "spread from the left to the right"),
+        ([TOP_RIGHT, TOP_LEFT], "spread from the left to the right, at the top"),
+        ([CENTER, RIGHT], "spread from the center to the right"),
+        ([TOP_LEFT, LEFT], "on the left"),
+        ([CENTER, BOTTOM], "in the center"),
+    ],
+)
+def test_describe_group(boxes: list[Box], expected: str) -> None:
+    assert describe_group(boxes) == expected
+
+
+def test_combined_style_lists_each_kind_once() -> None:
+    objects = [found("person", box=box) for box in (LEFT, CENTER, RIGHT)]
+    user = PROMPT_STYLES["combined"]([*objects, found("car", box=BOTTOM)]).user
+    assert "- 3 people: spread from the left to the right" in user
+    assert "- 1 car: at the bottom" in user
+    assert user.count("- ") == 2

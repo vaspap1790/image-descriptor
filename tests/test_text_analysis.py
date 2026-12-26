@@ -15,7 +15,8 @@ from image_descriptor.prompts import PROMPT_STYLES
     [
         ("Two men watch a flat\u2011screen TV.", {"person", "tv"}),
         ("A hot dog on a table.", {"hot dog", "dining table"}),
-        ("A teddy bear beside a bear.", {"teddy bear", "bear"}),
+        ("A teddy bear. The bear is small.", {"teddy bear"}),
+        ("A bear in a river.", {"bear"}),
         ("Knives, scissors and mice.", {"knife", "scissors", "mouse"}),
         ("A cart full of carpets.", set()),
     ],

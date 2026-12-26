@@ -45,6 +45,25 @@ def test_returns_certain_objects_with_the_best_first() -> None:
     assert objects[0].box.bottom == pytest.approx(0.7)
 
 
+def test_object_found_twice_is_reported_once_with_the_most_certain_box() -> None:
+    session = FakeSession(("bed", 0.6, (0.5, 0.5, 0.4, 0.42)), ("bed", 0.9, (0.5, 0.5, 0.4, 0.4)))
+    objects = DFineDetector(session).detect(PHOTO)
+    assert len(objects) == 1
+    assert objects[0].confidence == pytest.approx(0.9, abs=1e-4)
+
+
+def test_different_kinds_in_the_same_place_are_both_kept() -> None:
+    box = (0.5, 0.5, 0.4, 0.4)
+    assert len(DFineDetector(FakeSession(("cat", 0.9, box), ("bed", 0.8, box))).detect(PHOTO)) == 2
+
+
+def test_neighbours_of_the_same_kind_are_both_kept() -> None:
+    session = FakeSession(
+        ("person", 0.9, (0.4, 0.5, 0.4, 0.4)), ("person", 0.8, (0.5, 0.5, 0.4, 0.4))
+    )
+    assert len(DFineDetector(session).detect(PHOTO)) == 2
+
+
 def test_box_stays_inside_the_photo() -> None:
     session = FakeSession(("cat", 0.9, (0.0, 1.0, 0.5, 0.5)))
     assert DFineDetector(session).detect(PHOTO)[0].box == Box(0.0, 0.75, 0.25, 1.0)

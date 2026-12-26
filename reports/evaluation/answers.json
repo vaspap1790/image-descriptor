@@ -1,0 +1,952 @@
+{
+ "000000042102.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.9634383916854858,
+    "box": {
+     "left": 0.06828689575195312,
+     "top": 0.0081634521484375,
+     "right": 0.9953216314315796,
+     "bottom": 0.9852920770645142
+    }
+   },
+   {
+    "label": "handbag",
+    "confidence": 0.9220070242881775,
+    "box": {
+     "left": 0.044717103242874146,
+     "top": 0.5871492326259613,
+     "right": 0.28275400400161743,
+     "bottom": 0.8825880587100983
+    }
+   },
+   {
+    "label": "tie",
+    "confidence": 0.9153129458427429,
+    "box": {
+     "left": 0.4935685992240906,
+     "top": 0.18016034364700317,
+     "right": 0.5761458277702332,
+     "bottom": 0.4072650074958801
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A single person stands confidently, holding a sleek handbag in one hand while a tie drapes over their shoulder. The background is muted, keeping the focus on the stylish ensemble and the subtle interplay of accessories. The pose suggests a moment of poised readiness, as if the individual is about to step into a professional setting.",
+   "strict": "The photo shows 1 person, 1 handbag, and 1 tie. No other objects are present.",
+   "combined": "A person occupies the center of the frame, with a handbag placed at the bottom left and a tie positioned at the top."
+  }
+ },
+ "000000066841.jpg": {
+  "objects": [
+   {
+    "label": "spoon",
+    "confidence": 0.7844746112823486,
+    "box": {
+     "left": 0.7348217964172363,
+     "top": 0.3282582014799118,
+     "right": 0.9440449476242065,
+     "bottom": 0.45914144814014435
+    }
+   },
+   {
+    "label": "toaster",
+    "confidence": 0.6385068297386169,
+    "box": {
+     "left": 0.23706352710723877,
+     "top": 0.27123937010765076,
+     "right": 0.8563768863677979,
+     "bottom": 0.8666724264621735
+    }
+   },
+   {
+    "label": "toaster",
+    "confidence": 0.6045597195625305,
+    "box": {
+     "left": 0.2342393398284912,
+     "top": 0.2169475555419922,
+     "right": 0.8606369495391846,
+     "bottom": 0.8738293647766113
+    }
+   },
+   {
+    "label": "spoon",
+    "confidence": 0.5892966985702515,
+    "box": {
+     "left": 0.02615271508693695,
+     "top": 0.6199413239955902,
+     "right": 0.14793561398983002,
+     "bottom": 0.683089405298233
+    }
+   }
+  ],
+  "answers": {
+   "simple": "In the photo, two stainless\u2011steel spoons sit neatly on a white countertop, their polished surfaces reflecting a subtle glow. Nearby, a pair of modern toasters\u2014one silver, one matte black\u2014stand side by side, their slots slightly ajar as if ready for fresh bread. The overall composition feels clean and minimal, with the appliances arranged in a balanced, symmetrical layout.",
+   "strict": "The photo shows two spoons and two toasters. Each object is listed: 2 spoons, 2 toasters. No additional details are provided.",
+   "combined": "Two spoons are spread from the left to the right side of the frame, while two toasters occupy the central area, filling most of the photo."
+  }
+ },
+ "000000089296.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.9596328139305115,
+    "box": {
+     "left": 0.347352534532547,
+     "top": 0.24787801504135132,
+     "right": 0.6803090274333954,
+     "bottom": 0.9907057881355286
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.9191766381263733,
+    "box": {
+     "left": 0.847616046667099,
+     "top": 0.001202404499053955,
+     "right": 0.9994119703769684,
+     "bottom": 0.6002085208892822
+    }
+   },
+   {
+    "label": "sports ball",
+    "confidence": 0.8657123446464539,
+    "box": {
+     "left": 0.9264251589775085,
+     "top": 0.7824954688549042,
+     "right": 0.9488663077354431,
+     "bottom": 0.8145280182361603
+    }
+   },
+   {
+    "label": "sports ball",
+    "confidence": 0.8591540455818176,
+    "box": {
+     "left": 0.6036019027233124,
+     "top": 0.6949392855167389,
+     "right": 0.6251480877399445,
+     "bottom": 0.725045770406723
+    }
+   },
+   {
+    "label": "sports ball",
+    "confidence": 0.8501087427139282,
+    "box": {
+     "left": 0.7206742763519287,
+     "top": 0.872482568025589,
+     "right": 0.7385015487670898,
+     "bottom": 0.9054836928844452
+    }
+   },
+   {
+    "label": "baseball bat",
+    "confidence": 0.6305637359619141,
+    "box": {
+     "left": 0.5393536388874054,
+     "top": 0.07995375990867615,
+     "right": 0.6263861358165741,
+     "bottom": 0.32787245512008667
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A sunny outdoor scene shows two people standing side by side, each holding a baseball bat. In front of them, three brightly colored sports balls\u2014perhaps a soccer ball, a basketball, and a tennis ball\u2014are scattered on the grass. The relaxed pose and scattered equipment suggest a casual game or practice session.",
+   "strict": "The photo shows 3 sports balls, 2 people, and 1 baseball bat. The sports balls are arranged in a small cluster, while the baseball bat lies beside them. The two people stand nearby, each holding one of the balls.",
+   "combined": "A baseball bat hangs at the top of the frame, while two people stand spread from the center toward the right side. At the bottom, three sports balls are scattered from the center to the right, completing the scene."
+  }
+ },
+ "000000119233.jpg": {
+  "objects": [
+   {
+    "label": "cat",
+    "confidence": 0.9398085474967957,
+    "box": {
+     "left": 0.15328440070152283,
+     "top": 0.28459787368774414,
+     "right": 0.9676300585269928,
+     "bottom": 0.9790564775466919
+    }
+   },
+   {
+    "label": "laptop",
+    "confidence": 0.7937646508216858,
+    "box": {
+     "left": 0.14613576233386993,
+     "top": 0.5397726595401764,
+     "right": 0.6386461704969406,
+     "bottom": 0.6699701249599457
+    }
+   },
+   {
+    "label": "potted plant",
+    "confidence": 0.6913408041000366,
+    "box": {
+     "left": 0.4972299337387085,
+     "top": 0.02119356393814087,
+     "right": 0.7866631746292114,
+     "bottom": 0.2844834327697754
+    }
+   },
+   {
+    "label": "cell phone",
+    "confidence": 0.6727226376533508,
+    "box": {
+     "left": 3.8154423236846924e-05,
+     "top": 0.6149063408374786,
+     "right": 0.09376799315214157,
+     "bottom": 0.7071199119091034
+    }
+   },
+   {
+    "label": "laptop",
+    "confidence": 0.6057432889938354,
+    "box": {
+     "left": 0.04777646064758301,
+     "top": 0.024784386157989502,
+     "right": 0.5012955069541931,
+     "bottom": 0.5442809462547302
+    }
+   },
+   {
+    "label": "laptop",
+    "confidence": 0.5140435695648193,
+    "box": {
+     "left": 0.026590943336486816,
+     "top": 0.023698270320892334,
+     "right": 0.5023190975189209,
+     "bottom": 0.5998832583427429
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A sleek office table hosts three laptops, each open and glowing with screens. A curious cat prowls near the center, its tail flicking as it watches a potted plant that adds a splash of green. A cell phone lies on the edge of the desk, its screen off but its presence hinting at a recent call.",
+   "strict": "The photo shows three laptops, a cat, a potted plant, and a cell phone. Each object is present in the scene, with the laptops numbered 1, 2, and 3. The cat, the potted plant, and the cell phone are also visible.",
+   "combined": "A cat dominates the center of the image, its body filling much of the frame. Three laptops spread from the left toward the center, also occupying a large portion of the photo, while a potted plant sits at the top. A cell phone rests on the left side."
+  }
+ },
+ "000000157928.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.9464828968048096,
+    "box": {
+     "left": 0.14705371111631393,
+     "top": 0.03806734085083008,
+     "right": 0.33862072974443436,
+     "bottom": 0.7730427980422974
+    }
+   },
+   {
+    "label": "car",
+    "confidence": 0.9287413954734802,
+    "box": {
+     "left": 0.0004339665174484253,
+     "top": 0.21184003353118896,
+     "right": 0.16132217645645142,
+     "bottom": 0.5184217691421509
+    }
+   },
+   {
+    "label": "car",
+    "confidence": 0.8465325832366943,
+    "box": {
+     "left": 0.3292011618614197,
+     "top": 0.21971048414707184,
+     "right": 0.470611572265625,
+     "bottom": 0.4192260354757309
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.8020081520080566,
+    "box": {
+     "left": 0.40739527344703674,
+     "top": 0.2616891860961914,
+     "right": 0.6789282262325287,
+     "bottom": 0.6383982300758362
+    }
+   },
+   {
+    "label": "skis",
+    "confidence": 0.7555935978889465,
+    "box": {
+     "left": 0.40814127027988434,
+     "top": 0.5387963056564331,
+     "right": 0.8040110915899277,
+     "bottom": 0.9628835916519165
+    }
+   },
+   {
+    "label": "backpack",
+    "confidence": 0.7449469566345215,
+    "box": {
+     "left": 0.46221503615379333,
+     "top": 0.17560428380966187,
+     "right": 0.6963588297367096,
+     "bottom": 0.43811213970184326
+    }
+   },
+   {
+    "label": "skis",
+    "confidence": 0.640377402305603,
+    "box": {
+     "left": 0.0004840046167373657,
+     "top": 0.7440052032470703,
+     "right": 0.1791410893201828,
+     "bottom": 0.9969608783721924
+    }
+   },
+   {
+    "label": "car",
+    "confidence": 0.6271120309829712,
+    "box": {
+     "left": 0.09342923760414124,
+     "top": 0.2182830199599266,
+     "right": 0.16787388920783997,
+     "bottom": 0.3431851640343666
+    }
+   },
+   {
+    "label": "skis",
+    "confidence": 0.573584794998169,
+    "box": {
+     "left": 0.4115973711013794,
+     "top": 0.5400875806808472,
+     "right": 0.7487829923629761,
+     "bottom": 0.9631181955337524
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A sunny parking lot is the backdrop, where three cars sit side by side, their windows reflecting the clear sky. In front of them, two people stand with a backpack on one shoulder, each holding a pair of skis that lie neatly on the ground. The scene captures a relaxed, outdoor vibe, ready for a day on the slopes.",
+   "strict": "The photo shows 3 cars, 3 pairs of skis, 2 people, and 1 backpack. The objects are arranged in a single scene. No additional details are provided.",
+   "combined": "Three cars line up from the left to the center of the scene, while two people are positioned between the left edge and the middle. A backpack sits at the top of the frame, and three pairs of skis are spread along the bottom, also from left to center. The arrangement places all the objects within the same general area of the photo."
+  }
+ },
+ "000000159977.jpg": {
+  "objects": [
+   {
+    "label": "giraffe",
+    "confidence": 0.9686697125434875,
+    "box": {
+     "left": 0.5165367424488068,
+     "top": 0.12213391065597534,
+     "right": 0.8108243644237518,
+     "bottom": 0.7915731072425842
+    }
+   },
+   {
+    "label": "zebra",
+    "confidence": 0.9296913743019104,
+    "box": {
+     "left": 0.31206096708774567,
+     "top": 0.531099945306778,
+     "right": 0.38514910638332367,
+     "bottom": 0.7411995828151703
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A tall giraffe stands gracefully beside a striped zebra in a sunlit savanna. The giraffe\u2019s long neck arches over the zebra, whose black and white stripes contrast sharply against the green grass. A few acacia trees dot the background, framing the gentle interaction between the two animals.",
+   "strict": "The photo contains 1 giraffe and 1 zebra.",
+   "combined": "A giraffe and a zebra stand together in the center of the frame."
+  }
+ },
+ "000000249643.jpg": {
+  "objects": [
+   {
+    "label": "train",
+    "confidence": 0.9307789206504822,
+    "box": {
+     "left": 0.0008282065391540527,
+     "top": 0.157739520072937,
+     "right": 0.7961140275001526,
+     "bottom": 0.9775526523590088
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.5543877482414246,
+    "box": {
+     "left": 0.5531878471374512,
+     "top": 0.4344141185283661,
+     "right": 0.599612832069397,
+     "bottom": 0.4834536612033844
+    }
+   },
+   {
+    "label": "train",
+    "confidence": 0.5208690166473389,
+    "box": {
+     "left": 0.7890979051589966,
+     "top": 0.386871337890625,
+     "right": 1.0,
+     "bottom": 0.5931677222251892
+    }
+   },
+   {
+    "label": "train",
+    "confidence": 0.5003032684326172,
+    "box": {
+     "left": 0.7894361019134521,
+     "top": 0.4067438244819641,
+     "right": 0.9169524908065796,
+     "bottom": 0.5742668509483337
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A lone figure stands on a platform as three sleek trains glide past, their polished metal gleaming in the daylight. The person, perhaps a commuter, watches the motion with a mix of curiosity and routine, framed by the rhythmic movement of the rail system. The scene captures the quiet energy of a bustling transit hub.",
+   "strict": "Three trains are visible in the image, and a single person is also present. No other objects are mentioned.",
+   "combined": "Three trains stretch from the center toward the right side, dominating the scene, while a single person stands in the middle. The trains occupy most of the frame, leaving the person as the only other element."
+  }
+ },
+ "000000329080.jpg": {
+  "objects": [
+   {
+    "label": "bed",
+    "confidence": 0.9145872592926025,
+    "box": {
+     "left": 0.17755946516990662,
+     "top": 0.21627992391586304,
+     "right": 0.9986113607883453,
+     "bottom": 0.9893537163734436
+    }
+   },
+   {
+    "label": "cell phone",
+    "confidence": 0.630423903465271,
+    "box": {
+     "left": 0.5285094678401947,
+     "top": 0.4802185297012329,
+     "right": 0.5450197756290436,
+     "bottom": 0.4952271580696106
+    }
+   },
+   {
+    "label": "bed",
+    "confidence": 0.5955004692077637,
+    "box": {
+     "left": 0.002377331256866455,
+     "top": 0.289239764213562,
+     "right": 0.5166954398155212,
+     "bottom": 0.7539393901824951
+    }
+   },
+   {
+    "label": "bed",
+    "confidence": 0.540617048740387,
+    "box": {
+     "left": 0.0030913949012756348,
+     "top": 0.3771098852157593,
+     "right": 0.512047290802002,
+     "bottom": 0.7536636590957642
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A small bedroom is captured, with three neatly made beds arranged side by side, each with crisp white linens and a few decorative pillows. In the center of the scene, a cell phone rests on a bedside table, its screen glowing softly, suggesting a recent use or a call waiting. The room feels quiet and orderly, with a subtle sense of everyday life.",
+   "strict": "The photo shows 3 beds and 1 cell phone.",
+   "combined": "Three beds stretch from the left side of the frame toward the center, occupying most of the space. In the middle of the arrangement, a single cell phone sits on a surface. The composition is dominated by the beds, with the phone positioned centrally."
+  }
+ },
+ "000000402346.jpg": {
+  "objects": [
+   {
+    "label": "bowl",
+    "confidence": 0.9540317058563232,
+    "box": {
+     "left": 0.27605366706848145,
+     "top": 0.5198831558227539,
+     "right": 0.8856768608093262,
+     "bottom": 0.9914915561676025
+    }
+   },
+   {
+    "label": "dining table",
+    "confidence": 0.5695628523826599,
+    "box": {
+     "left": 0.0006080865859985352,
+     "top": 0.0022282004356384277,
+     "right": 0.9996086359024048,
+     "bottom": 0.9883278012275696
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A simple dining table sits in a quiet kitchen, its wooden surface polished to a warm sheen. On the table rests a single bowl, its ceramic glaze catching the light and adding a subtle splash of color to the otherwise neutral setting. The arrangement feels calm and uncluttered, inviting a moment of quiet reflection.",
+   "strict": "A bowl sits on a dining table. The dining table is the only other object present. The photo contains exactly one bowl and one dining table.",
+   "combined": "A bowl sits at the bottom of the frame, occupying a large portion of the view. In the center, a dining table fills much of the remaining space. The two objects together dominate the composition."
+  }
+ },
+ "000000404922.jpg": {
+  "objects": [
+   {
+    "label": "tennis racket",
+    "confidence": 0.9461583495140076,
+    "box": {
+     "left": 0.09480896592140198,
+     "top": 0.6017337739467621,
+     "right": 0.41758766770362854,
+     "bottom": 0.7575902044773102
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.9450284242630005,
+    "box": {
+     "left": 0.32329297065734863,
+     "top": 0.044465839862823486,
+     "right": 0.6686899662017822,
+     "bottom": 0.9232447743415833
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.941652238368988,
+    "box": {
+     "left": 0.649922788143158,
+     "top": 0.28653430938720703,
+     "right": 0.9490241408348083,
+     "bottom": 0.9464356899261475
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.8672643899917603,
+    "box": {
+     "left": 0.10481065511703491,
+     "top": 0.37407824397087097,
+     "right": 0.3826391100883484,
+     "bottom": 0.9143889248371124
+    }
+   },
+   {
+    "label": "tennis racket",
+    "confidence": 0.7789989113807678,
+    "box": {
+     "left": 0.8549395203590393,
+     "top": 0.5313429236412048,
+     "right": 0.9480883479118347,
+     "bottom": 0.6978225111961365
+    }
+   },
+   {
+    "label": "tennis racket",
+    "confidence": 0.7189410924911499,
+    "box": {
+     "left": 0.555316835641861,
+     "top": 0.18930839002132416,
+     "right": 0.6672581136226654,
+     "bottom": 0.6299183517694473
+    }
+   },
+   {
+    "label": "sports ball",
+    "confidence": 0.5245731472969055,
+    "box": {
+     "left": 0.30136634409427643,
+     "top": 0.37188686430454254,
+     "right": 0.33320949971675873,
+     "bottom": 0.39908455312252045
+    }
+   }
+  ],
+  "answers": {
+   "simple": "Three people stand on a bright, grassy court, each holding a tennis racket. A single tennis ball sits near the center, ready for the next rally, while the players\u2019 casual attire and focused expressions suggest a friendly match in progress. The scene captures the energy and simplicity of a relaxed outdoor game.",
+   "strict": "The photo shows 3 tennis rackets, 3 people, and 1 sports ball. Each object is present in the frame. No additional details are provided.",
+   "combined": "Three tennis rackets stretch from the left to the right side of the frame, while three people occupy most of the space in a similar left\u2011to\u2011right arrangement. A single sports ball sits on the left, near the rackets. The overall scene is dominated by the horizontal spread of rackets and people."
+  }
+ },
+ "000000416330.jpg": {
+  "objects": [
+   {
+    "label": "cat",
+    "confidence": 0.9233463406562805,
+    "box": {
+     "left": 0.059256941080093384,
+     "top": 0.004427134990692139,
+     "right": 0.9987026154994965,
+     "bottom": 0.9843239784240723
+    }
+   },
+   {
+    "label": "bed",
+    "confidence": 0.7984983921051025,
+    "box": {
+     "left": 0.0005930066108703613,
+     "top": 0.001291036605834961,
+     "right": 0.9997090697288513,
+     "bottom": 0.9885447025299072
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A fluffy cat lounges contentedly on a cozy bed, its tail curled around its paws. The bed\u2019s soft, patterned blanket drapes neatly over the mattress, creating a warm, inviting scene. The cat\u2019s bright eyes and relaxed posture suggest it\u2019s enjoying a peaceful nap in a snug corner.",
+   "strict": "The photo shows a cat and a bed. The cat is present, and the bed is also present. No other objects are mentioned.",
+   "combined": "A cat occupies the central portion of the frame, its body filling much of the space, while a bed also sits in the same central area, sharing the same space."
+  }
+ },
+ "000000477805.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.7320243120193481,
+    "box": {
+     "left": 0.4546157121658325,
+     "top": 0.010302364826202393,
+     "right": 0.9799840450286865,
+     "bottom": 0.9867470264434814
+    }
+   },
+   {
+    "label": "laptop",
+    "confidence": 0.6872730255126953,
+    "box": {
+     "left": 0.10590218007564545,
+     "top": 0.5316098630428314,
+     "right": 0.45303143560886383,
+     "bottom": 0.9408060610294342
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A lone individual sits at a small table, focused on a laptop that rests in front of them. The person\u2019s posture suggests concentration, with hands poised over the keyboard, while the laptop\u2019s screen glows softly, casting a subtle light across the surrounding space. The setting appears minimalistic, emphasizing the connection between the user and their device.",
+   "strict": "The photo shows 1 person and 1 laptop. The person is positioned near the laptop, which is placed on a surface. No other objects are visible.",
+   "combined": "A person occupies the right side of the frame, filling most of the view, while a laptop sits at the bottom left corner."
+  }
+ },
+ "000000508101.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.8773265480995178,
+    "box": {
+     "left": 0.6415000259876251,
+     "top": 0.4972487986087799,
+     "right": 0.6775738894939423,
+     "bottom": 0.6907957494258881
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.7882119417190552,
+    "box": {
+     "left": 0.7679373919963837,
+     "top": 0.6081939339637756,
+     "right": 0.8355849087238312,
+     "bottom": 0.697353184223175
+    }
+   },
+   {
+    "label": "boat",
+    "confidence": 0.7835008502006531,
+    "box": {
+     "left": 0.09491169452667236,
+     "top": 0.5472139418125153,
+     "right": 0.6694732308387756,
+     "bottom": 0.6979647576808929
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.5278254151344299,
+    "box": {
+     "left": 0.09757436811923981,
+     "top": 0.5142849981784821,
+     "right": 0.15444128215312958,
+     "bottom": 0.5848408639431
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.5185785293579102,
+    "box": {
+     "left": 0.10282820463180542,
+     "top": 0.5139724910259247,
+     "right": 0.24033379554748535,
+     "bottom": 0.6429136097431183
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A small wooden boat glides across a calm lake, its wooden planks weathered by sun and water. Four people sit on the bow and stern, laughing and pointing toward the horizon, their colorful clothing contrasting with the muted blues of the water and sky. The scene captures a quiet, joyful moment of camaraderie on a serene day.",
+   "strict": "The photo shows four people and a single boat. No other objects are present. The composition includes only these two elements.",
+   "combined": "Four people are spread from the left to the right side of the frame, while a single boat sits in the center. The arrangement places the boat between the individuals, creating a balanced visual line."
+  }
+ },
+ "000000513524.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.9589661359786987,
+    "box": {
+     "left": 0.45291924476623535,
+     "top": 0.034950077533721924,
+     "right": 0.7882676124572754,
+     "bottom": 0.8012104034423828
+    }
+   },
+   {
+    "label": "surfboard",
+    "confidence": 0.9013695120811462,
+    "box": {
+     "left": 0.23042446374893188,
+     "top": 0.695756584405899,
+     "right": 0.6865522861480713,
+     "bottom": 0.8528424203395844
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A lone surfer stands on a sandy beach, holding a bright blue surfboard under one arm. The sun casts long shadows across the shoreline, and gentle waves lap at the shore in the background. The scene captures a quiet moment of anticipation before a day of riding the surf.",
+   "strict": "The photo shows 1 person and 1 surfboard. The person is positioned near the surfboard. No other objects are present.",
+   "combined": "A person stands in the center of the frame, filling most of the view, while a surfboard lies at the bottom."
+  }
+ },
+ "000000530624.jpg": {
+  "objects": [
+   {
+    "label": "bed",
+    "confidence": 0.9533319473266602,
+    "box": {
+     "left": 0.0006525814533233643,
+     "top": 0.016468793153762817,
+     "right": 0.9995686709880829,
+     "bottom": 0.9898411929607391
+    }
+   },
+   {
+    "label": "dog",
+    "confidence": 0.9045388102531433,
+    "box": {
+     "left": 0.15035676956176758,
+     "top": 0.2215288281440735,
+     "right": 0.9574183225631714,
+     "bottom": 0.6305522918701172
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A cozy bedroom scene shows a single bed with soft, neutral bedding, its headboard framed by a small nightstand. A friendly dog, likely a small or medium breed, sits beside the bed, looking up with attentive eyes, adding a warm, domestic touch to the room. The lighting is gentle, highlighting the tranquil atmosphere of a quiet, well-kept space.",
+   "strict": "The photo shows a single bed and a single dog. The bed is the only furniture present, and the dog is the only animal. No other objects are visible.",
+   "combined": "A bed dominates the center of the frame, its mattress and bedding filling most of the space, while a dog occupies the same central area, filling much of the photo."
+  }
+ },
+ "000000531036.jpg": {
+  "objects": [
+   {
+    "label": "bus",
+    "confidence": 0.9565730690956116,
+    "box": {
+     "left": 0.00028505921363830566,
+     "top": 0.34383082389831543,
+     "right": 0.32890164852142334,
+     "bottom": 0.6343333125114441
+    }
+   },
+   {
+    "label": "bus",
+    "confidence": 0.9502244591712952,
+    "box": {
+     "left": 0.29772281646728516,
+     "top": 0.09061825275421143,
+     "right": 0.998965859413147,
+     "bottom": 0.7081008553504944
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.9334333539009094,
+    "box": {
+     "left": 0.8005883693695068,
+     "top": 0.44000592827796936,
+     "right": 0.9619464874267578,
+     "bottom": 0.725524514913559
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A bright, sunny street scene shows two buses parked side by side, their doors open and windows reflecting the clear sky. A lone person stands near the front of one bus, perhaps waiting or checking a schedule, while the other bus remains empty. The background hints at a quiet suburban road with a few trees and a distant building.",
+   "strict": "The photo shows 2 buses and 1 person. No other objects are present.",
+   "combined": "Two buses occupy most of the frame, stretching from the left to the center, while a person stands on the right side."
+  }
+ },
+ "000000539445.jpg": {
+  "objects": [
+   {
+    "label": "train",
+    "confidence": 0.926523745059967,
+    "box": {
+     "left": 0.42187777161598206,
+     "top": 0.3907679319381714,
+     "right": 0.7711854875087738,
+     "bottom": 0.7697938680648804
+    }
+   },
+   {
+    "label": "car",
+    "confidence": 0.7355069518089294,
+    "box": {
+     "left": 0.1699775978922844,
+     "top": 0.543856143951416,
+     "right": 0.2003970816731453,
+     "bottom": 0.5657738447189331
+    }
+   },
+   {
+    "label": "car",
+    "confidence": 0.5845909118652344,
+    "box": {
+     "left": 0.1464332491159439,
+     "top": 0.5350940525531769,
+     "right": 0.1741572469472885,
+     "bottom": 0.5509783923625946
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A bustling scene unfolds on a busy railway platform: two sleek cars are parked side by side, their polished surfaces reflecting the bright overhead lights, while a massive train looms in the background, its steel carriages glinting against the sky. Passengers in the foreground hurry past, some pausing to admire the powerful locomotive, which dominates the frame with its imposing presence. The contrast between the compact cars and the towering train highlights the dynamic mix of road and rail transport in this urban setting.",
+   "strict": "The photo contains two cars and one train. Each object is visible in the frame. No additional details are provided.",
+   "combined": "A train occupies the center of the scene, while two cars are positioned to its left. The train dominates the middle, with the cars forming a smaller cluster on the left side. The arrangement places the train centrally and the cars to its left."
+  }
+ },
+ "000000555972.jpg": {
+  "objects": [
+   {
+    "label": "vase",
+    "confidence": 0.946931004524231,
+    "box": {
+     "left": 0.1899646669626236,
+     "top": 0.4538543224334717,
+     "right": 0.5549185127019882,
+     "bottom": 0.9899348020553589
+    }
+   },
+   {
+    "label": "book",
+    "confidence": 0.8406633734703064,
+    "box": {
+     "left": 0.5607401132583618,
+     "top": 0.5889225006103516,
+     "right": 0.8093287944793701,
+     "bottom": 0.6571522951126099
+    }
+   },
+   {
+    "label": "vase",
+    "confidence": 0.8332186341285706,
+    "box": {
+     "left": 0.10280684381723404,
+     "top": 0.4106941819190979,
+     "right": 0.17076005786657333,
+     "bottom": 0.5121313333511353
+    }
+   },
+   {
+    "label": "vase",
+    "confidence": 0.7651389241218567,
+    "box": {
+     "left": 0.6409697234630585,
+     "top": 0.36310333013534546,
+     "right": 0.7032656967639923,
+     "bottom": 0.5031231641769409
+    }
+   },
+   {
+    "label": "chair",
+    "confidence": 0.7584919929504395,
+    "box": {
+     "left": 0.0007582604885101318,
+     "top": 0.5992061197757721,
+     "right": 0.3099311590194702,
+     "bottom": 0.9932712018489838
+    }
+   },
+   {
+    "label": "book",
+    "confidence": 0.5564095377922058,
+    "box": {
+     "left": 0.5065930783748627,
+     "top": 0.6357450187206268,
+     "right": 0.7696990072727203,
+     "bottom": 0.709178239107132
+    }
+   },
+   {
+    "label": "chair",
+    "confidence": 0.5379428267478943,
+    "box": {
+     "left": 0.539303183555603,
+     "top": 0.8887649178504944,
+     "right": 0.9991475343704224,
+     "bottom": 0.9974150061607361
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A quiet study corner is framed by a wooden table, where three elegant vases sit beside two open books, their pages fluttering slightly in a gentle breeze. Two comfortable chairs flank the table, their cushions a muted gray that contrasts softly with the warm, natural light streaming in from a nearby window. The overall scene feels calm and inviting, as if ready for a quiet afternoon of reading and reflection.",
+   "strict": "The photo shows three vases, two books, and two chairs. Each object is present in the frame, with the vases, books, and chairs arranged in a simple composition. No additional details are provided.",
+   "combined": "Three vases are arranged from left to right across the scene, while two books are positioned from the center toward the right. At the bottom, two chairs extend from left to right, completing the layout."
+  }
+ },
+ "000000563349.jpg": {
+  "objects": [
+   {
+    "label": "person",
+    "confidence": 0.9445488452911377,
+    "box": {
+     "left": 0.43464189767837524,
+     "top": 0.3899740129709244,
+     "right": 0.8580111861228943,
+     "bottom": 0.6398984044790268
+    }
+   },
+   {
+    "label": "surfboard",
+    "confidence": 0.7814401984214783,
+    "box": {
+     "left": 0.8421310484409332,
+     "top": 0.4671686440706253,
+     "right": 0.9155507981777191,
+     "bottom": 0.6893076151609421
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A lone surfer stands on a sandy beach, surfboard tucked under one arm, gazing out toward the rolling waves. The early morning light casts a warm glow, highlighting the crisp silhouette of the board against the horizon. The scene captures a quiet moment of anticipation before the next ride.",
+   "strict": "The photo contains 1 person and 1 surfboard.",
+   "combined": "A person stands in the middle of the frame while a surfboard is positioned to the right."
+  }
+ },
+ "000000566436.jpg": {
+  "objects": [
+   {
+    "label": "bench",
+    "confidence": 0.9663581252098083,
+    "box": {
+     "left": 0.00872892141342163,
+     "top": 0.226157546043396,
+     "right": 0.8107690215110779,
+     "bottom": 0.9928531646728516
+    }
+   },
+   {
+    "label": "person",
+    "confidence": 0.9552123546600342,
+    "box": {
+     "left": 0.11460530757904053,
+     "top": 0.0017455816268920898,
+     "right": 0.6306459903717041,
+     "bottom": 0.657656192779541
+    }
+   }
+  ],
+  "answers": {
+   "simple": "A lone person sits on a wooden bench in a quiet park setting, surrounded by tall trees and a soft patch of grass. The bench\u2019s simple design contrasts with the relaxed posture of the individual, who appears to be enjoying a peaceful moment of contemplation. The overall scene conveys a sense of calm and solitude.",
+   "strict": "The photo shows a single bench (1) and a single person (1). The bench is positioned in the foreground while the person is seated on it. No other objects are present.",
+   "combined": "A person occupies the upper portion of the frame while a bench dominates the center, filling most of the view."
+  }
+ }
+}

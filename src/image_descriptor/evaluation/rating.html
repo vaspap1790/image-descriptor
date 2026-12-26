@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rate the descriptions</title>
+<style>
+  :root { color-scheme: light dark; --line: light-dark(#c9ced6, #454b55); --accent: light-dark(#1d5fb8, #7db4ff); }
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; max-width: 1180px; padding: 20px; font: 16px/1.5 system-ui, sans-serif;
+         background: light-dark(#fff, #16191e); color: light-dark(#1a1d21, #e8eaed); }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+  h1 { font-size: 22px; margin: 0; }
+  details { margin: 10px 0 18px; } summary { cursor: pointer; color: var(--accent); }
+  main { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 28px; align-items: start; }
+  img { width: 100%; max-height: 78vh; object-fit: contain; position: sticky; top: 20px; }
+  article { border-top: 1px solid var(--line); padding: 14px 0 18px; }
+  article:first-child { border-top: 0; padding-top: 0; }
+  h2 { font-size: 17px; margin: 0 0 4px; } p { margin: 0 0 12px; }
+  fieldset { border: 0; margin: 0; padding: 3px 0; display: flex; align-items: center; gap: 6px; }
+  legend { float: left; width: 110px; padding: 0; }
+  label { position: relative; }
+  input { position: absolute; inset: 0; opacity: 0; margin: 0; width: 100%; height: 100%; cursor: pointer; }
+  label span { display: grid; place-items: center; width: 40px; height: 36px; border: 1px solid var(--line); border-radius: 6px; }
+  input:checked + span { background: var(--accent); border-color: var(--accent); color: light-dark(#fff, #10141a); font-weight: 700; }
+  input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+  nav { display: flex; gap: 10px; align-items: center; margin-top: 8px; }
+  button { font: inherit; padding: 9px 18px; border-radius: 6px; border: 1px solid var(--accent); background: none; color: var(--accent); cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+  #message { min-height: 1.5em; }
+  @media (max-width: 760px) { main { grid-template-columns: 1fr; } img { position: static; max-height: 45vh; } }
+</style>
+<header><h1>Rate the descriptions</h1><span id="progress" role="status"></span></header>
+<details open>
+  <summary>What the scores mean (1 = very poor, 5 = very good)</summary>
+  <b>Clarity:</b> is it easy to understand?<br>
+  <b>Coherence:</b> do the sentences fit together and read naturally?<br>
+  <b>Accuracy:</b> is everything it says true for this photo? Lower the score for invented or wrong details.
+</details>
+<main><img id="photo" alt="The photo that the texts describe"><div><div id="texts"></div>
+  <nav><button id="back">Back</button><button id="next">Next photo</button></nav>
+  <p id="message" role="alert"></p></div></main>
+<script>
+  const QUESTIONS = ["clarity", "coherence", "accuracy"];
+  const $ = (id) => document.getElementById(id);
+  let pages = [], ratings = {}, current = 0;
+
+  const isDone = (text) => QUESTIONS.every((question) => ratings[text.id]?.[question]);
+
+  function showProgress() {
+    const texts = pages.flatMap((page) => page.texts);
+    const done = texts.filter(isDone).length;
+    $("progress").textContent = `Photo ${current + 1} of ${pages.length}, ${done} of ${texts.length} texts rated`;
+    $("message").textContent = done === texts.length ? "All texts are rated and saved. You can close this page." : "";
+  }
+
+  async function save(id, question, score) {
+    try {
+      const response = await fetch("/ratings", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id, question, score }),
+      });
+      if (!response.ok) throw new Error();
+      (ratings[id] ??= {})[question] = score;
+      showProgress();
+    } catch {
+      $("message").textContent = "This score was not saved. Check that the rating command is still running, then choose it again.";
+    }
+  }
+
+  function showScale(text, question) {
+    const group = document.createElement("fieldset");
+    const legend = document.createElement("legend");
+    legend.textContent = question[0].toUpperCase() + question.slice(1);
+    group.append(legend);
+    for (let score = 1; score <= 5; score++) {
+      const label = document.createElement("label"), input = document.createElement("input"), number = document.createElement("span");
+      input.type = "radio"; input.name = `${text.id}-${question}`;
+      input.checked = ratings[text.id]?.[question] === score;
+      input.onchange = () => save(text.id, question, score);
+      number.textContent = score;
+      label.append(input, number); group.append(label);
+    }
+    return group;
+  }
+
+  function show(index) {
+    current = index;
+    $("photo").src = `/photos/${pages[index].photo}`;
+    $("texts").replaceChildren(...pages[index].texts.map((text, position) => {
+      const article = document.createElement("article"), title = document.createElement("h2"), body = document.createElement("p");
+      title.textContent = `Text ${"ABC"[position]}`; body.textContent = text.text;
+      article.append(title, body, ...QUESTIONS.map((question) => showScale(text, question)));
+      return article;
+    }));
+    $("back").disabled = index === 0; $("next").disabled = index === pages.length - 1;
+    showProgress(); scrollTo(0, 0);
+  }
+
+  $("back").onclick = () => show(current - 1);
+  $("next").onclick = () => show(current + 1);
+  fetch("/pages").then((response) => response.json()).then((data) => {
+    ({ pages, ratings } = data);
+    const unfinished = pages.findIndex((page) => !page.texts.every(isDone));
+    show(Math.max(0, unfinished));
+  });
+</script>
+</html>

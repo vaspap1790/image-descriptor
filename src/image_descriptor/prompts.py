@@ -30,10 +30,13 @@ You cannot see the photo. You only know the list of detected objects, so:
 - Do not invent colours, places, weather, actions, feelings or a story.
 - If there is little to say, write less."""
 NATURAL_RULES = """
-You cannot see the photo. You only know the detected objects and their places, so:
-- Mention every object with its number, and nothing else that could be in the photo.
+You cannot see the photo. You only know the detected objects and roughly where they are, so:
+- Mention every kind of object with its number, and nothing else that could be in the photo.
 - Do not invent colours, rooms, weather, actions, feelings or a story.
-- Use the places only to say simply what is in the middle, at the side or largest.
+- Treat objects of the same kind as one group. Never number them, as in "person 1".
+- Do not guess that someone holds or uses an object, or that objects form a row.
+- Do not comment on the composition, the arrangement or the mood.
+- Start with what stands out and use places only where they help to imagine the photo.
 - Write natural, flowing sentences for a reader who sees neither the list nor these rules.
 - Never mention the list, the rules, or what is missing or unknown.
 - One sentence is enough for one or two objects."""
@@ -49,6 +52,8 @@ Two people appear in the photo, along with one bicycle."""
 
 LARGE_SHARE = 0.25
 MEDIUM_SHARE = 0.05
+ROWS = ("top", "middle", "bottom")
+COLUMNS = ("left", "center", "right")
 
 
 def list_objects(objects: Sequence[DetectedObject]) -> str:
@@ -78,8 +83,8 @@ def positions_prompt(objects: Sequence[DetectedObject]) -> Prompt:
 
 
 def combined_prompt(objects: Sequence[DetectedObject]) -> Prompt:
-    """Joins the rules and the positions, and asks for natural language."""
-    return Prompt(f"{TASK}\n{NATURAL_RULES}", _request_with_places(objects))
+    """Joins the rules with one place for each kind of object, and asks for natural language."""
+    return Prompt(f"{TASK}\n{NATURAL_RULES}", _request_with_groups(objects))
 
 
 PROMPT_STYLES: Mapping[str, PromptBuilder] = MappingProxyType(
@@ -99,12 +104,37 @@ DEFAULT_STYLE = "combined"
 
 def describe_place(box: Box) -> str:
     """Return for example "bottom left, small"."""
-    row = _third((box.top + box.bottom) / 2, ("top", "middle", "bottom"))
-    column = _third((box.left + box.right) / 2, ("left", "center", "right"))
+    row, column = _cell(box)
     place = "center" if (row, column) == ("middle", "center") else f"{row} {column}"
     if box.area >= LARGE_SHARE:
         return f"{place}, large"
     return f"{place}, {'medium' if box.area >= MEDIUM_SHARE else 'small'}"
+
+
+def describe_group(boxes: Sequence[Box]) -> str:
+    """Return for example "on the left" for one box, or "spread from the left to the right"."""
+    places = {_cell(box) for box in boxes}
+    rows, columns = ({place[axis] for place in places} for axis in (0, 1))
+    if len(places) == 1:
+        text = _name_cell(*places.pop())
+    elif len(columns) == 1:
+        text = {"left": "on the left", "center": "in the center", "right": "on the right"}[
+            columns.pop()
+        ]
+    else:
+        ends = [name for name in COLUMNS if name in columns]
+        text = f"spread from the {ends[0]} to the {ends[-1]}"
+        if len(rows) == 1 and rows != {"middle"}:
+            text += f", at the {rows.pop()}"
+    if max(box.area for box in boxes) >= LARGE_SHARE:
+        text += ", filling much of the photo"
+    return text
+
+
+def _name_cell(row: str, column: str) -> str:
+    if row == "middle":
+        return "in the center" if column == "center" else f"on the {column}"
+    return f"at the {row}" if column == "center" else f"at the {row} {column}"
 
 
 def _request(objects: Sequence[DetectedObject]) -> str:
@@ -114,6 +144,21 @@ def _request(objects: Sequence[DetectedObject]) -> str:
 def _request_with_places(objects: Sequence[DetectedObject]) -> str:
     places = "\n".join(f"- {item.label}: {describe_place(item.box)}" for item in objects)
     return f"{_request(objects)}\n\nPlace and size of each object:\n{places}"
+
+
+def _request_with_groups(objects: Sequence[DetectedObject]) -> str:
+    boxes: dict[str, list[Box]] = {}
+    for item in objects:
+        boxes.setdefault(item.label, []).append(item.box)
+    places = "\n".join(
+        f"- {count_phrase(label, len(group))}: {describe_group(group)}"
+        for label, group in boxes.items()
+    )
+    return f"{_request(objects)}\n\nWhere they are:\n{places}"
+
+
+def _cell(box: Box) -> tuple[str, str]:
+    return _third((box.top + box.bottom) / 2, ROWS), _third((box.left + box.right) / 2, COLUMNS)
 
 
 def _third(value: float, names: tuple[str, str, str]) -> str:

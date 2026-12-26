@@ -72,7 +72,11 @@ _DETAILS = {kind: _pattern(words) for kind, words in DETAIL_WORDS.items()}
 
 def mentioned_objects(text: str) -> set[str]:
     """Return the labels of the COCO objects that the text names."""
-    return {_LABEL_BY_PHRASE[phrase] for phrase in _OBJECTS.findall(_normalize(text))}
+    labels = {_LABEL_BY_PHRASE[phrase] for phrase in _OBJECTS.findall(_normalize(text))}
+    if "teddy bear" in labels:
+        # After "a teddy bear", the words "the bear" mean the same toy.
+        labels.discard("bear")
+    return labels
 
 
 def share_mentioned(text: str, labels: Collection[str]) -> float:

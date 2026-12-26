@@ -9,7 +9,7 @@ from pathlib import Path
 from statistics import mean
 from typing import Any
 
-from image_descriptor.evaluation.run_prompts import ANSWERS
+from image_descriptor.evaluation.run_prompts import DESIGN
 from image_descriptor.evaluation.text_analysis import (
     DETAIL_WORDS,
     added_details,
@@ -52,7 +52,7 @@ def score_all(records: Mapping[str, Any]) -> dict[str, dict[str, Any]]:
 
 
 def main() -> None:
-    scores = score_all(json.loads(ANSWERS.read_text(encoding="utf-8")))
+    scores = score_all(json.loads(DESIGN.answers.read_text(encoding="utf-8")))
     RESULTS.write_text(json.dumps(scores, indent=2) + "\n", encoding="utf-8")
     for style, row in scores.items():
         print(style, json.dumps(row))

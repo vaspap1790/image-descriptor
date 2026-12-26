@@ -61,17 +61,17 @@
   },
   "combined": {
     "answers": 20,
-    "words": 45.9,
+    "words": 34.2,
     "objects_mentioned": 1.0,
-    "details_per_answer": 1.1,
-    "answers_with_details": 18,
+    "details_per_answer": 0.75,
+    "answers_with_details": 12,
     "answers_about_the_task": 0,
     "details_by_kind": {
       "colour": 0,
-      "place": 0,
+      "place": 0.1,
       "light": 0,
       "mood": 0,
-      "action": 1.1
+      "action": 0.65
     }
   }
 }

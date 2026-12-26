@@ -15,6 +15,8 @@ from image_descriptor.labels import LABELS
 
 INPUT_SIZE = 640
 DEFAULT_THRESHOLD = 0.5
+# Two boxes of the same kind that share this much are one object, found twice.
+DUPLICATE_OVERLAP = 0.75
 
 
 @dataclass(frozen=True, slots=True)
@@ -86,7 +88,19 @@ class DFineDetector:
             )
         except Exception as error:  # see from_file
             raise DetectionError("The object detector failed on this photo.") from error
-        return _to_objects(logits[0], boxes[0], self._threshold)
+        return without_duplicates(_to_objects(logits[0], boxes[0], self._threshold))
+
+
+def without_duplicates(objects: Sequence[DetectedObject]) -> list[DetectedObject]:
+    """Keep the most certain of the objects that share a kind and almost the same box."""
+    kept: list[DetectedObject] = []
+    for item in sorted(objects, key=lambda found: found.confidence, reverse=True):
+        if not any(
+            item.label == other.label and item.box.overlap(other.box) >= DUPLICATE_OVERLAP
+            for other in kept
+        ):
+            kept.append(item)
+    return kept
 
 
 def _to_tensor(photo: Image.Image) -> npt.NDArray[np.float32]:

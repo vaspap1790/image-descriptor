@@ -37,7 +37,7 @@
    "strict": "The photo shows 2 sinks and 1 tv.",
    "examples": "Objects detected in the photo: 2 sinks, 1 TV. The image shows a modern kitchen with two stainless\u2011steel sinks side by side, each with a faucet and a small countertop. In the background, a flat\u2011screen TV hangs on the wall, adding a touch of contemporary living space.",
    "positions": "A medium-sized television sits centered on the wall, its screen glowing softly. Two small sinks flank the TV, one positioned at the bottom right and the other at the bottom left, creating a balanced, functional layout. The overall scene feels compact yet well-organized.",
-   "combined": "In the center of the scene sits a medium-sized TV. To the bottom right and bottom left, each a small sink, flank the screen. The sinks occupy the lower corners while the TV remains the focal point in the middle."
+   "combined": "A television sits in the middle of the scene while two sinks stretch across the lower portion from left to right."
   }
  },
  "000000022705.jpg": {
@@ -148,7 +148,7 @@
    "strict": "The photo shows 4 bottles, 2 refrigerators, 1 person, 1 bowl, 1 oven, and 1 wine glass. The objects are arranged in a kitchen setting. The person is positioned near the appliances.",
    "examples": "Objects detected in the photo: 4 bottles, 2 refrigerators, 1 person, 1 bowl, 1 oven, 1 wine glass. The image shows a person standing in a kitchen with two refrigerators in the background, a bowl on a counter, and an oven. A wine glass and four bottles are arranged on the countertop, completing the scene.",
    "positions": "A large refrigerator and a person stand side by side in the center of the frame, both dominating the scene. To the left, a small bowl and two small bottles sit beside a tiny oven at the bottom, while a third bottle sits in the middle left. A small wine glass and another bottle are positioned centrally, and a fourth bottle rests at the top left, completing the arrangement.",
-   "combined": "In the center of the frame a large refrigerator and a large person stand side by side, with a small wine glass also positioned at the center. To the middle left, a small bowl and two small bottles are placed together, while a small oven sits at the bottom left. A third small bottle is positioned at the top left, completing the arrangement."
+   "combined": "A person stands in the center, filling much of the frame, with a wine glass in hand. Two refrigerators dominate the middle of the scene, while four bottles are spread from the left toward the center. A bowl sits on the left side and an oven is positioned at the bottom left."
   }
  },
  "000000025228.jpg": {
@@ -179,7 +179,7 @@
    "strict": "The photo shows 1 person and 1 surfboard. The person is positioned next to the surfboard. No other objects are present.",
    "examples": "The photo features a single person standing beside a surfboard. The individual is likely preparing to hit the waves, with the board positioned ready for use. The scene captures a moment of anticipation in a beach setting.",
    "positions": "A medium\u2011sized person stands centered in the frame, their posture relaxed as they hold a medium surfboard at the bottom center of the image. The surfboard\u2019s sleek shape contrasts with the person\u2019s silhouette, creating a balanced composition that hints at an upcoming wave. The overall scene feels poised, ready for a splash of action.",
-   "combined": "A medium-sized person stands in the center of the frame while a medium-sized surfboard lies at the bottom center."
+   "combined": "A person stands in the center of the frame, while a surfboard lies at the bottom. The two elements together create a simple, balanced composition."
   }
  },
  "000000026941.jpg": {
@@ -290,7 +290,7 @@
    "strict": "The photo shows 8 suitcases and 2 people. The objects are arranged in the scene.",
    "examples": "Objects detected in the photo: 8 suitcases, 2 people. The image shows two people standing beside a stack of eight suitcases, likely preparing to travel. The suitcases are neatly arranged, suggesting an organized departure.",
    "positions": "A bustling travel scene unfolds with eight suitcases arranged in a semi\u2011circular pattern: a medium suitcase sits at the top center, another medium at the center, and a small one at the top left. Three small suitcases cluster on the left side, one small on the middle right, and a small one at the center, while two people\u2014both small and positioned at the top left\u2014watch the arrangement. The composition conveys a lively, organized chaos typical of a busy airport departure.",
-   "combined": "The photo shows two people and eight suitcases arranged across the scene. Suitcase 1 is at the top center, medium in size, while suitcase 2 sits in the center, also medium; suitcase 3 is small at the top left, and suitcase 4 is small on the middle left; suitcase 5 is another small item on the middle left, and suitcase 6 is small in the center; suitcase 7 is medium in the center, and suitcase 8 is small on the middle right. The two people, both small, are positioned at the top left."
+   "combined": "Eight suitcases are arranged from left to right, while two people stand at the top left corner."
   }
  },
  "000000027696.jpg": {
@@ -351,7 +351,7 @@
    "strict": "The photo shows 2 people seated at a dining table. A pizza sits on the table, accompanied by 1 fork. The scene is centered around the table and the food.",
    "examples": "Objects detected in the photo: 2 people, 1 pizza, 1 fork, 1 dining table. The image shows two people seated at a dining table, with a pizza placed in the center and a fork beside it. The setting appears casual, likely a home dining scene.",
    "positions": "A large pizza sits in the center of a spacious dining table, with a small fork positioned just above it at the top center. Two people stand near the table: one in the middle of the top row and another on the top left, both of medium size, watching the pizza. The scene is set in a bright, well\u2011lit dining area where the table dominates the foreground.",
-   "combined": "Two people sit at a large dining table in the center of the scene. A large pizza sits in the middle of the table, while a small fork is positioned at the top center above the pizza. One person is located at the top center, and the other is at the top left, both medium in size."
+   "combined": "A dining table occupies the center of the frame, with a pizza placed directly on it, filling most of the space. A fork rests at the top of the table. Two people sit from the left side toward the center, positioned above the table."
   }
  },
  "000000043581.jpg": {
@@ -402,7 +402,7 @@
    "strict": "The photo shows a dining table with a pizza placed on it. A bottle sits next to the pizza, and a fork is positioned beside the bottle. All four items\u2014the pizza, dining table, bottle, and fork\u2014are visible in the frame.",
    "examples": "The photo shows a dining table set with a single pizza in the center. A bottle and a fork are placed beside the pizza, suggesting a casual meal setting. The overall composition highlights the simple arrangement of food and tableware.",
    "positions": "A large pizza sits at the center of a spacious dining table, dominating the scene. A small bottle rests just above the table\u2019s center, while a small fork is positioned on the middle right side, ready for use. The arrangement gives the impression of a casual, ready\u2011to\u2011eat setting.",
-   "combined": "The large pizza (1) sits in the center of the large dining table (2). A small bottle (3) is positioned at the top center, while a small fork (4) rests on the middle right side."
+   "combined": "A pizza sits prominently in the center of a dining table, filling most of the frame. A bottle rests near the top of the image, while a fork is positioned on the right side. The table itself occupies the central area, providing a backdrop for the pizza."
   }
  },
  "000000052007.jpg": {
@@ -473,7 +473,7 @@
    "strict": "The photo shows 4 people, 1 bus, and 1 backpack. The people are positioned around the bus, and the backpack is visible among them. No other objects are present.",
    "examples": "Objects detected in the photo: 4 people, 1 bus, 1 backpack. The image shows four people standing beside a bus, one of them holding a backpack. The bus is parked at a curb, with the group looking toward the road.",
    "positions": "A large bus dominates the center of the frame, its bright colors contrasting with the surrounding scenery. Four people stand near the bus\u2019s rear doors\u2014two on the right side and two in the middle\u2014each appearing small against the vehicle\u2019s scale. A backpack sits on the right side, tucked beside one of the figures, completing the modest group.",
-   "combined": "A large bus dominates the center of the frame. In the middle right, two small people stand beside a small backpack, while two other small people are positioned in the center. The arrangement places the bus at the middle, the two people and the backpack on the right side, and the remaining two people in the center."
+   "combined": "A bus dominates the center of the frame, filling most of the view. Four people are spread from the bus toward the right side, and a single backpack sits on the right. The composition shows the bus as the main element with the people and backpack positioned around it."
   }
  },
  "000000084362.jpg": {
@@ -534,7 +534,7 @@
    "strict": "The photo shows 2 couches, 1 cat, 1 person, and 1 tv. The person sits on one of the couches while the cat is nearby. The tv is positioned on a stand or wall in the background.",
    "examples": "The photo shows a cozy living room with two couches arranged side by side. A person sits on one couch while a cat lounges nearby, and a TV is mounted on the wall opposite. The scene conveys a relaxed, comfortable atmosphere.",
    "positions": "A small person sits in the middle of a room, their figure framed by a large couch at the bottom center and a medium couch to the middle left. A medium\u2011sized cat lounges at the bottom center, while a medium TV sits on the top right corner, completing the cozy living\u2011room scene. The arrangement gives a balanced, relaxed feel to the space.",
-   "combined": "A medium cat sits at the bottom center of the scene, while a small person stands in the center. A medium TV occupies the top right corner, and two couches are present: a large one also at the bottom center and a medium one on the middle left. The arrangement places the cat and the large couch together at the bottom, the person centrally, the medium couch slightly left, and the TV up high on the right."
+   "combined": "A person sits in the center of the scene, surrounded by two couches that stretch from the left side toward the middle. A cat rests at the bottom of the frame, while a television occupies the top right corner. The arrangement fills most of the space with furniture and the living room elements."
   }
  },
  "000000124277.jpg": {
@@ -595,7 +595,7 @@
    "strict": "The photo contains four cars and one train. The cars are positioned in front of the train, which is visible in the background. No other objects are present.",
    "examples": "Objects detected in the photo: 4 cars, 1 train. The image shows a bustling scene on a railway crossing, with a single train barreling through the center while four cars are parked or moving along the adjacent road. The vehicles create a dynamic contrast between the speed of the train and the stationary or slower-moving cars.",
    "positions": "A large train dominates the middle\u2011right side of the frame, its sleek metal body stretching across the scene. Four small cars cluster nearby, all positioned to the right of the train, creating a compact, bustling composition. The overall layout emphasizes the contrast between the train\u2019s imposing size and the cars\u2019 modest scale.",
-   "combined": "In the photo, a large train sits in the middle right, surrounded by four small cars also positioned in the middle right."
+   "combined": "A train occupies most of the right side of the frame, with four cars also positioned on the right."
   }
  },
  "000000154718.jpg": {
@@ -626,7 +626,7 @@
    "strict": "The photo shows 1 person and 1 toilet.",
    "examples": "Objects detected in the photo: 1 person, 1 toilet. The image shows a single person standing near a toilet, likely in a restroom setting. The focus is on the person and the toilet, with minimal background detail.",
    "positions": "A single person stands at the bottom center of the frame, occupying a large portion of the image. In the middle of the scene, a similarly large toilet dominates the background, creating a stark contrast between the human figure and the fixture. The composition emphasizes the juxtaposition of everyday life and mundane infrastructure.",
-   "combined": "A large person stands at the bottom center of the frame, while a large toilet occupies the center of the image."
+   "combined": "A person occupies the lower portion of the frame, while a toilet dominates the central area."
   }
  },
  "000000207306.jpg": {
@@ -677,7 +677,7 @@
    "strict": "The photo shows 2 people, a 1 teddy bear, and a 1 cup. No other objects are present.",
    "examples": "Objects detected in the photo: 2 people, 1 teddy bear, 1 cup. The picture shows two people standing together, one holding a cup while the other gently cradles a teddy bear. The scene feels cozy and playful.",
    "positions": "In the center of the frame sits a medium\u2011sized teddy bear, its plush fur catching the light. To the left and right of the bear, two small figures\u2014perhaps children\u2014stand side by side, their faces turned toward the toy. A medium cup rests at the bottom center, completing the cozy, playful composition.",
-   "combined": "In the center of the frame sits a medium teddy bear, flanked on the left by a small person and on the right by another small person. A medium cup rests at the bottom center of the scene. The arrangement places the bear in the middle, the two people on either side, and the cup below."
+   "combined": "Two people stand side by side, one on the left and one on the right, while a teddy bear sits in the center. A cup rests at the bottom of the scene. The arrangement places the bear between the two people, with the cup positioned below them."
   }
  },
  "000000217400.jpg": {
@@ -698,7 +698,7 @@
    "strict": "The photo contains a single object: a train (1). The image focuses solely on this train, with no other objects or elements present.",
    "examples": "The photo features a single train, its sleek metal body glinting under the sky. The locomotive is positioned on a set of tracks, with a clear view of its wheels and front end, suggesting movement or a moment of pause. The background is a simple, unobtrusive landscape, keeping the focus entirely on the train.",
    "positions": "A large train dominates the frame, positioned right in the center of the image. Its sleek, metallic exterior gleams under the bright sky, giving the scene a sense of motion and grandeur. The surrounding landscape is minimal, keeping all attention on the impressive locomotive.",
-   "combined": "A large train sits in the center of the frame."
+   "combined": "A train dominates the frame, positioned centrally and filling most of the image."
   }
  },
  "000000237316.jpg": {
@@ -739,7 +739,7 @@
    "strict": "The photo shows a small bathroom area. It contains two sinks and one toilet. No other objects are visible.",
    "examples": "Objects detected in the photo: 2 sinks, 1 toilet. The image shows a compact bathroom layout with two sinks side by side, each with a faucet and a small countertop. A toilet is positioned to the right of the sinks, completing the functional space.",
    "positions": "The photo shows a compact bathroom layout with a medium-sized toilet positioned at the bottom left corner. In the center, a small sink sits on a countertop, while a medium-sized sink is located at the bottom center, creating a balanced arrangement of fixtures. The overall scene is functional and neatly organized.",
-   "combined": "In the photo, a medium-sized toilet sits in the bottom left corner. A small sink is positioned in the center, while a medium-sized sink occupies the bottom center. The arrangement places the toilet and the larger sink near the lower part of the scene, with the smaller sink centered above them."
+   "combined": "The photo shows a bathroom with two sinks positioned centrally, while a single toilet is located at the bottom left corner. The sinks occupy the middle area, and the toilet sits to their lower left."
   }
  },
  "000000252219.jpg": {
@@ -810,7 +810,7 @@
    "strict": "The photo shows 3 people, 1 umbrella, 1 traffic light, and 1 backpack. The people are positioned near the traffic light, and the umbrella is held by one of them. The backpack is visible in the scene.",
    "examples": "Objects detected in the photo: 3 people, 1 umbrella, 1 traffic light, 1 backpack. Three people stand near a traffic light, one holding an umbrella while the others carry backpacks. The scene captures a brief moment of urban life.",
    "positions": "Three medium\u2011sized people stand in the center of the frame, one on the left, one on the right, and one directly in the middle. A small umbrella is tucked into the top right corner, while a small traffic light hangs above the center of the scene. A small backpack rests beside the central figure, completing the composition.",
-   "combined": "Three people stand in the middle of the frame, one on the right, one on the left, and one centered, all of medium size. A small umbrella is positioned in the top right corner, while a small traffic light sits in the top center. A small backpack is located at the center of the scene."
+   "combined": "Three people stand side by side from left to right, with a backpack placed centrally among them. An umbrella rests at the top right corner of the scene, while a traffic light is positioned at the top. The arrangement places the umbrella and traffic light above the group, with the backpack in the middle."
   }
  },
  "000000257370.jpg": {
@@ -911,7 +911,7 @@
    "strict": "Three people are present in the photo, along with two potted plants, two remotes, one TV, and one book. The objects are arranged in a domestic setting. The composition includes the listed items without additional details.",
    "examples": "The photo shows a living room scene with three people standing or sitting near a TV. Two potted plants sit on either side of the TV, and two remote controls lie on the coffee table. A book is also visible on the table, adding a casual, relaxed vibe to the setting.",
    "positions": "A small book sits on a middle\u2011left surface, with a remote beside it, while a larger person stands to the middle left. In the middle right, a medium\u2011sized TV dominates the scene, flanked by a medium\u2011sized person and a small remote. Two tiny potted plants rest at the top right, completing the arrangement.",
-   "combined": "Three people appear in the photo: one large figure on the middle left, a medium figure on the middle right, and a small figure at the center. Two potted plants are positioned at the top right, each small. On the middle left sits a small remote and a small book, while on the middle right a medium TV and a small remote are present."
+   "combined": "Three people occupy most of the frame, moving from the left side toward the right. A television sits on the right, while two potted plants are positioned at the top right corner. Two remotes are scattered across the scene, and a book rests on the left."
   }
  },
  "000000309484.jpg": {
@@ -952,7 +952,7 @@
    "strict": "A single person stands in the frame, holding a banana in one hand and a toothbrush in the other. The person is the only figure present, and the banana and toothbrush are the only objects detected. No additional elements are described.",
    "examples": "The photo shows a single person holding a banana in one hand while a toothbrush rests on a nearby surface. The setting appears to be a kitchen or bathroom, with simple lighting and a neutral background. The focus is on the juxtaposition of the everyday items in the person's hands.",
    "positions": "A large person stands in the center of the frame, their silhouette filling most of the space. A small banana peeks from the top right corner, adding a splash of yellow, while a medium-sized toothbrush sits just below the person\u2019s center, slightly to the left, creating a playful contrast. The composition balances the human figure with the quirky objects in a simple, eye\u2011catching arrangement.",
-   "combined": "A large person stands in the center of the frame, holding a medium toothbrush. A small banana is positioned in the top right corner. The toothbrush is centered, slightly smaller than the person."
+   "combined": "A person occupies the center of the frame, filling most of the space. A banana rests at the top right corner, while a toothbrush sits in the middle of the scene. The composition highlights the three distinct items."
   }
  },
  "000000344100.jpg": {
@@ -1033,7 +1033,7 @@
    "strict": "The photo shows a dining table with a cup, a sandwich, a laptop, a spoon, a handbag, and a bottle placed on it. Each item is numbered: 1 cup, 1 sandwich, 1 laptop, 1 dining table, 1 spoon, 1 handbag, 1 bottle. No other objects are present.",
    "examples": "The photo shows a dining table with a laptop open on one side, a sandwich placed beside it, and a cup of beverage next to a spoon. A handbag and a bottle are also visible on the table, completing the scene.",
    "positions": "A small laptop and a spoon sit on the left side of a large dining table, while a handbag rests beside them. In the middle of the table, a cup and a sandwich occupy the left and right halves respectively, both small in size. A medium bottle is positioned on the top right corner, completing the scene.",
-   "combined": "A small cup sits in the middle left of a large dining table, while a small sandwich rests in the middle right. A small laptop, a small spoon, and a small handbag are positioned together in the top left corner, and a medium bottle occupies the top right. The dining table dominates the scene, with the other items arranged around it."
+   "combined": "A dining table dominates the center of the frame, with a cup placed on its left side and a sandwich on its right. At the top left corner, a laptop, a spoon, and a handbag sit together, while a bottle occupies the top right corner. The arrangement of these items fills the scene."
   }
  },
  "000000383339.jpg": {
@@ -1074,7 +1074,7 @@
    "strict": "There are 3 people.",
    "examples": "Three people are captured in the photo, standing close together. Their expressions and posture suggest a casual gathering, with one person slightly leaning toward the others. The background is blurred, keeping the focus on the trio.",
    "positions": "Three people are captured in a small, close\u2011up frame. One stands at the bottom center, another at the bottom left, and a third occupies the center of the image, all appearing small and evenly spaced. The composition gives a balanced, intimate feel.",
-   "combined": "Three people are visible in the image. Person 1 is positioned at the bottom center, while person 2 is at the bottom left; both are small in size. Person 3 occupies the center of the frame, also small."
+   "combined": "Three people stand spread from the left to the center of the frame."
   }
  },
  "000000476415.jpg": {
@@ -1105,7 +1105,7 @@
    "strict": "A photo shows 1 person standing in front of a neutral background. The person is wearing 1 tie. No other objects or details are present.",
    "examples": "A single person stands in the frame, wearing a neatly tied necktie. The focus is on the person's upper body, with the tie prominently displayed against a neutral background. The overall composition highlights the formal attire of the individual.",
    "positions": "A single person stands in the center of the frame, occupying most of the space. In the middle of their torso, a medium\u2011sized tie hangs neatly, adding a splash of color to the otherwise plain composition. The overall effect is a focused, minimalist portrait that highlights the subject and their accessory.",
-   "combined": "A large person stands in the center of the frame, holding a medium tie that also occupies the center. The tie is positioned directly in front of the person, creating a balanced composition."
+   "combined": "A person stands in the center of the frame, filling most of the photo, and a tie hangs in the middle beside them."
   }
  },
  "000000579321.jpg": {
@@ -1136,7 +1136,7 @@
    "strict": "1 dog, 1 person.",
    "examples": "Objects detected in the photo: 1 dog, 1 person. A person is standing beside a friendly dog, both looking directly at the camera. The scene captures a warm, casual moment between human and pet.",
    "positions": "A medium\u2011sized person stands at the top center of the frame, looking down toward a large dog that dominates the center of the photo. The dog\u2019s presence fills the middle portion of the image, creating a strong focal point, while the person\u2019s upright posture adds a sense of scale and perspective. The composition balances the two subjects, drawing the viewer\u2019s eye from the human figure to the canine companion.",
-   "combined": "A large dog sits in the center of the frame, while a medium-sized person stands above it at the top center. The dog dominates the scene, with the person positioned directly above it."
+   "combined": "A person stands at the top of the frame while a dog occupies the center, filling most of the photo."
   }
  }
 }

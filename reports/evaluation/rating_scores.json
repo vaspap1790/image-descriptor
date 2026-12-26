@@ -1,0 +1,20 @@
+{
+  "combined": {
+    "texts": 10,
+    "clarity": 3.9,
+    "coherence": 3.2,
+    "accuracy": 3.5
+  },
+  "strict": {
+    "texts": 10,
+    "clarity": 3.7,
+    "coherence": 2.9,
+    "accuracy": 3
+  },
+  "simple": {
+    "texts": 10,
+    "clarity": 3.5,
+    "coherence": 3.1,
+    "accuracy": 2.4
+  }
+}

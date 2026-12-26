@@ -1,0 +1,86 @@
+{
+  "simple": {
+    "texts": 20,
+    "chair_objects": 0.16,
+    "chair_texts": 0.25,
+    "recall": 0.778,
+    "wrong_from_detector": {
+      "potted plant": 1,
+      "cell phone": 1,
+      "dining table": 1,
+      "surfboard": 1
+    },
+    "wrong_from_writer": {
+      "dining table": 3,
+      "keyboard": 1
+    },
+    "missed_by_detector": {
+      "bird": 2,
+      "bottle": 1,
+      "cup": 1,
+      "spoon": 1,
+      "suitcase": 1,
+      "vase": 1,
+      "book": 1,
+      "couch": 1,
+      "snowboard": 1
+    },
+    "missed_by_writer": {
+      "person": 2
+    }
+  },
+  "strict": {
+    "texts": 20,
+    "chair_objects": 0.104,
+    "chair_texts": 0.25,
+    "recall": 0.796,
+    "wrong_from_detector": {
+      "potted plant": 1,
+      "cell phone": 1,
+      "dining table": 1,
+      "sports ball": 1,
+      "surfboard": 1
+    },
+    "wrong_from_writer": {},
+    "missed_by_detector": {
+      "bird": 2,
+      "bottle": 1,
+      "cup": 1,
+      "spoon": 1,
+      "suitcase": 1,
+      "vase": 1,
+      "book": 1,
+      "couch": 1,
+      "dining table": 1,
+      "snowboard": 1
+    },
+    "missed_by_writer": {}
+  },
+  "combined": {
+    "texts": 20,
+    "chair_objects": 0.104,
+    "chair_texts": 0.25,
+    "recall": 0.796,
+    "wrong_from_detector": {
+      "potted plant": 1,
+      "cell phone": 1,
+      "dining table": 1,
+      "sports ball": 1,
+      "surfboard": 1
+    },
+    "wrong_from_writer": {},
+    "missed_by_detector": {
+      "bird": 2,
+      "bottle": 1,
+      "cup": 1,
+      "spoon": 1,
+      "suitcase": 1,
+      "vase": 1,
+      "book": 1,
+      "couch": 1,
+      "dining table": 1,
+      "snowboard": 1
+    },
+    "missed_by_writer": {}
+  }
+}
