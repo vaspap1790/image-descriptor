@@ -20,7 +20,7 @@ from image_descriptor.llm import LanguageModel
 from image_descriptor.prompts import Prompt, simple_prompt
 from image_descriptor.web import tickets
 from image_descriptor.web.app import MAX_REQUEST_BYTES, create_app
-from image_descriptor.web.limits import RequestLimiter
+from image_descriptor.web.limits import BusyError, PhotoQueue, RequestLimiter
 
 
 class FailingLanguageModel:
@@ -47,7 +47,7 @@ def client(
         describer,
         secret_key=key,
         limiter=limiter,
-        queue_seconds=0.05,
+        queue=PhotoQueue(2, 0.05),
         visitor_header=visitor_header,
     )
     return app.test_client()
@@ -160,6 +160,11 @@ def test_visitors_behind_a_proxy_have_separate_limits() -> None:
     assert statuses(browser, "1.1.1.1", "2.2.2.2", "1.1.1.1") == [400, 400, 429]
 
 
+def test_addresses_of_one_ipv6_network_share_a_limit() -> None:
+    browser = client(allowed=1, visitor_header="CF-Connecting-IP")
+    assert statuses(browser, "2001:db8::1", "2001:db8::2", "2001:db8:0:1::1") == [400, 429, 400]
+
+
 def test_address_header_is_ignored_without_a_proxy() -> None:
     assert statuses(client(allowed=1), "1.1.1.1", "2.2.2.2") == [400, 429]
 
@@ -188,6 +193,14 @@ def test_photo_does_not_wait_forever_for_another_one() -> None:
         finish.set()
         first.join()
     assert send_photo(browser).status_code == 200
+
+
+def test_full_queue_refuses_at_once_and_opens_again() -> None:
+    queue = PhotoQueue(photos=1, seconds=60)
+    with queue.turn(), pytest.raises(BusyError), queue.turn():
+        pass
+    with queue.turn():
+        pass
 
 
 def test_unknown_address_and_health() -> None:

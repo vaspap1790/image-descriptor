@@ -69,7 +69,7 @@ class ChatCompletionsModel:
             response = self._client.post(
                 self._url, headers=self._headers, json=self._request_body(prompt)
             )
-        except httpx.TransportError as error:
+        except httpx.RequestError as error:
             raise _TemporaryError(
                 LanguageModelTimeoutError("The description service did not answer in time.")
             ) from error

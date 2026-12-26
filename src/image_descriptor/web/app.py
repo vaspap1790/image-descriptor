@@ -1,9 +1,8 @@
 """The Flask application: one page and two steps, objects first and then the text."""
 
 import logging
-import threading
 from http import HTTPStatus
-from ipaddress import ip_address
+from ipaddress import IPv6Address, ip_address, ip_network
 
 from flask import Flask, Response, jsonify, render_template, request
 from werkzeug.exceptions import HTTPException, RequestEntityTooLarge
@@ -19,14 +18,15 @@ from image_descriptor.errors import (
     LanguageModelTimeoutError,
 )
 from image_descriptor.images import MAX_BYTES
-from image_descriptor.web.limits import RequestLimiter
+from image_descriptor.web.limits import BusyError, PhotoQueue, RequestLimiter
 from image_descriptor.web.tickets import InvalidTicketError, TicketOffice
 
 logger = logging.getLogger(__name__)
 
 # The form around the photo needs a little space too.
 MAX_REQUEST_BYTES = MAX_BYTES + 64 * 1024
-LONGEST_QUEUE_SECONDS = 45.0
+# One home or phone usually owns all the IPv6 addresses that share these first bits.
+IPV6_NETWORK_BITS = 64
 
 SECURITY_HEADERS = {
     "Content-Security-Policy": (
@@ -36,10 +36,6 @@ SECURITY_HEADERS = {
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "no-referrer",
 }
-
-
-class BusyError(ImageDescriptorError):
-    """Too many photos at the same time, or from the same visitor."""
 
 
 # The first matching class decides, so the special cases come first.
@@ -58,7 +54,7 @@ def create_app(
     *,
     secret_key: str,
     limiter: RequestLimiter,
-    queue_seconds: float = LONGEST_QUEUE_SECONDS,
+    queue: PhotoQueue,
     visitor_header: str | None = None,
 ) -> Flask:
     """Build the application.
@@ -69,8 +65,6 @@ def create_app(
     app = Flask(__name__)
     app.config["MAX_CONTENT_LENGTH"] = MAX_REQUEST_BYTES
     tickets = TicketOffice(secret_key)
-    # The server is small, so it examines one photo at a time.
-    detector_is_free = threading.Lock()
 
     @app.get("/")
     def show_page() -> str:
@@ -86,13 +80,8 @@ def create_app(
         upload = request.files.get("photo")
         if upload is None:
             raise InvalidImageError("Choose a photo first.")
-        data = upload.read()
-        if not detector_is_free.acquire(timeout=queue_seconds):
-            raise BusyError("Many photos are waiting right now. Try again in a minute.")
-        try:
-            objects = describer.find_objects(data)
-        finally:
-            detector_is_free.release()
+        with queue.turn():
+            objects = describer.find_objects(upload.read())
         if not objects:
             return jsonify(objects=[], text=NOTHING_FOUND)
         return jsonify(objects=[_for_page(item) for item in objects], ticket=tickets.issue(objects))
@@ -125,9 +114,12 @@ def _visitor_address(header: str | None) -> str:
     if header is None:
         return connected
     try:
-        return str(ip_address(request.headers.get(header, "").strip()))
+        address = ip_address(request.headers.get(header, "").strip())
     except ValueError:
         return connected
+    if isinstance(address, IPv6Address):
+        return str(ip_network((address, IPV6_NETWORK_BITS), strict=False))
+    return str(address)
 
 
 def _for_page(item: DetectedObject) -> dict[str, object]:

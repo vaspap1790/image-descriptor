@@ -1,6 +1,5 @@
 """A fixed sample of COCO photos whose objects were labelled by people."""
 
-import json
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from pathlib import Path
@@ -8,6 +7,7 @@ from pathlib import Path
 import httpx
 
 from image_descriptor.detection import Box
+from image_descriptor.evaluation.json_files import read_json
 
 DOWNLOADS_AT_ONCE = 8
 
@@ -28,7 +28,7 @@ class LabelledPhoto:
 
 
 def read_sample(path: Path) -> list[LabelledPhoto]:
-    photos = json.loads(path.read_text(encoding="utf-8"))["photos"]
+    photos = read_json(path)["photos"]
     return [
         LabelledPhoto(
             name=photo["name"],

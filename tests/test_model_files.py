@@ -35,3 +35,9 @@ def test_damaged_file_is_not_used(tmp_path: Path) -> None:
     (tmp_path / MODEL.name).write_bytes(b"damaged")
     with pytest.raises(ModelFileError, match="damaged"):
         ensure_model(MODEL, tmp_path, client())
+
+
+def test_folder_that_cannot_be_used_is_explained(tmp_path: Path) -> None:
+    (tmp_path / "file").write_text("not a folder")
+    with pytest.raises(ModelFileError, match="could not be read or saved"):
+        ensure_model(MODEL, tmp_path / "file" / "models", client())

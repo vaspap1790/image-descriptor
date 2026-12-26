@@ -14,7 +14,8 @@ from importlib.resources import files
 from pathlib import Path
 from typing import Any
 
-from image_descriptor.evaluation.run_prompts import EVALUATION, PHOTOS
+from image_descriptor.evaluation.experiments import EVALUATION, PHOTOS
+from image_descriptor.evaluation.json_files import read_json, write_json
 
 RATINGS = Path("reports/evaluation/ratings.json")
 QUESTIONS = ("clarity", "coherence", "accuracy")
@@ -45,7 +46,7 @@ class RatingSession:
                 texts.append({"id": text_id, "text": records[photo]["answers"][style]})
             self._pages.append({"photo": photo, "texts": texts})
         self._scores: dict[str, dict[str, dict[str, int]]] = (
-            json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+            read_json(path) if path.exists() else {}
         )
 
     def for_page(self) -> dict[str, Any]:
@@ -66,8 +67,7 @@ class RatingSession:
             raise ValueError("a score is a whole number from 1 to 5")
         photo, style = self._style_of[text_id]
         self._scores.setdefault(photo, {}).setdefault(style, {})[question] = score
-        self._path.parent.mkdir(parents=True, exist_ok=True)
-        self._path.write_text(json.dumps(self._scores, indent=1) + "\n", encoding="utf-8")
+        write_json(self._path, self._scores, indent=1)
 
 
 def make_handler(session: RatingSession, photo_folder: Path) -> type[BaseHTTPRequestHandler]:
@@ -113,7 +113,7 @@ def make_handler(session: RatingSession, photo_folder: Path) -> type[BaseHTTPReq
 def main() -> None:
     if not EVALUATION.answers.exists():
         sys.exit("Collect the answers first: see run_prompts.")
-    records = json.loads(EVALUATION.answers.read_text(encoding="utf-8"))
+    records = read_json(EVALUATION.answers)
     # A photo counts only when every style has answered about it.
     complete = {
         name: record

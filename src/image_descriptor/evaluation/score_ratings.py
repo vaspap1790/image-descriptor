@@ -9,6 +9,7 @@ from collections.abc import Mapping
 from pathlib import Path
 from statistics import mean
 
+from image_descriptor.evaluation.json_files import read_json, write_json
 from image_descriptor.evaluation.rate import QUESTIONS, RATINGS
 
 RESULTS = Path("reports/evaluation/rating_scores.json")
@@ -32,10 +33,10 @@ def main() -> None:
     if not RATINGS.exists():
         sys.exit("There are no scores yet: see rate.")
     try:
-        averages = average_ratings(json.loads(RATINGS.read_text(encoding="utf-8")))
+        averages = average_ratings(read_json(RATINGS))
     except KeyError:
         sys.exit("Some texts have no score for every question. Finish the rating first.")
-    RESULTS.write_text(json.dumps(averages, indent=2) + "\n", encoding="utf-8")
+    write_json(RESULTS, averages)
     for style, row in averages.items():
         print(style, json.dumps(row))
 

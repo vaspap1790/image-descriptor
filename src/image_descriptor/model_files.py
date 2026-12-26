@@ -35,13 +35,22 @@ DFINE_SMALL = ModelFile(
 def ensure_model(model: ModelFile, folder: Path, client: httpx.Client) -> Path:
     """Return the path of the model, downloading it if it is not there yet."""
     path = folder / model.name
-    if path.exists():
-        if _sha256(path) != model.sha256:
+    try:
+        if not path.exists():
+            _download(model, path, client)
+        elif _sha256(path) != model.sha256:
             raise ModelFileError(f"{model.name} is damaged. Delete it and try again.")
-        return path
-    folder.mkdir(parents=True, exist_ok=True)
+    except httpx.HTTPError as error:
+        raise ModelFileError(f"{model.name} could not be downloaded.") from error
+    except OSError as error:
+        raise ModelFileError(f"{model.name} could not be read or saved.") from error
+    return path
+
+
+def _download(model: ModelFile, path: Path, client: httpx.Client) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
     # The final name appears only after the checksum is right.
-    handle, partial_name = tempfile.mkstemp(dir=folder, suffix=".part")
+    handle, partial_name = tempfile.mkstemp(dir=path.parent, suffix=".part")
     partial = Path(partial_name)
     try:
         with os.fdopen(handle, "wb") as file, client.stream("GET", model.url) as response:
@@ -51,11 +60,8 @@ def ensure_model(model: ModelFile, folder: Path, client: httpx.Client) -> Path:
         if _sha256(partial) != model.sha256:
             raise ModelFileError(f"The download of {model.name} is not the expected file.")
         partial.replace(path)
-    except httpx.HTTPError as error:
-        raise ModelFileError(f"{model.name} could not be downloaded.") from error
     finally:
         partial.unlink(missing_ok=True)
-    return path
 
 
 def _sha256(path: Path) -> str:

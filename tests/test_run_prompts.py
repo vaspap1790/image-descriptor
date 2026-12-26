@@ -7,13 +7,8 @@ from fakes import FakeDetector, FakeLanguageModel, found, photo_bytes
 from image_descriptor.detection import Box
 from image_descriptor.errors import LanguageModelBusyError
 from image_descriptor.evaluation.coco import LabelledObject, LabelledPhoto, read_sample
-from image_descriptor.evaluation.run_prompts import (
-    DESIGN,
-    EVALUATION,
-    SAMPLE,
-    choose_photos,
-    collect_answers,
-)
+from image_descriptor.evaluation.experiments import DESIGN, EVALUATION, SAMPLE, choose_photos
+from image_descriptor.evaluation.run_prompts import collect_answers
 from image_descriptor.prompts import PROMPT_STYLES, Prompt
 
 

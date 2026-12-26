@@ -16,12 +16,12 @@ from image_descriptor.config import DEFAULT_MODELS_DIR
 from image_descriptor.detection import DFineDetector
 from image_descriptor.evaluation.coco import LabelledPhoto, download_photos, read_sample
 from image_descriptor.evaluation.detection_scores import DetectionScore, score_photo
+from image_descriptor.evaluation.experiments import PHOTOS, SAMPLE
+from image_descriptor.evaluation.json_files import write_json
 from image_descriptor.factory import DOWNLOAD_TIMEOUT
 from image_descriptor.images import load_photo
 from image_descriptor.model_files import DFINE_SMALL, ensure_model
 
-SAMPLE = Path("samples/coco_200.json")
-PHOTOS = Path("data/coco")
 NANO = DEFAULT_MODELS_DIR / "dfine_nano.onnx"
 RESULTS = Path("reports/detectors.json")
 THRESHOLDS = (0.3, 0.4, 0.5, 0.6, 0.7)
@@ -38,8 +38,7 @@ def main() -> None:
     with ProcessPoolExecutor(len(paths)) as pool:
         rows = pool.map(_measure, paths, [photos] * len(paths), [images] * len(paths))
         results = dict(zip(("nano", "small"), rows, strict=True))
-    RESULTS.parent.mkdir(exist_ok=True)
-    RESULTS.write_text(json.dumps({"photos": len(photos), "detectors": results}, indent=2) + "\n")
+    write_json(RESULTS, {"photos": len(photos), "detectors": results})
     for name, row in results.items():
         print(name, json.dumps(row))
 

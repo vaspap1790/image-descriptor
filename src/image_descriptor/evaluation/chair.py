@@ -17,7 +17,8 @@ from pathlib import Path
 from typing import Any
 
 from image_descriptor.evaluation.coco import read_sample
-from image_descriptor.evaluation.run_prompts import EVALUATION, SAMPLE
+from image_descriptor.evaluation.experiments import EVALUATION, SAMPLE
+from image_descriptor.evaluation.json_files import read_json, write_json
 from image_descriptor.evaluation.text_analysis import mentioned_objects
 
 RESULTS = Path("reports/evaluation/chair.json")
@@ -92,8 +93,8 @@ def _share(part: int, whole: int) -> float:
 
 def main() -> None:
     real = {photo.name: {item.label for item in photo.objects} for photo in read_sample(SAMPLE)}
-    scores = score_answers(json.loads(EVALUATION.answers.read_text(encoding="utf-8")), real)
-    RESULTS.write_text(json.dumps(scores, indent=2) + "\n", encoding="utf-8")
+    scores = score_answers(read_json(EVALUATION.answers), real)
+    write_json(RESULTS, scores)
     for style, row in scores.items():
         print(style, json.dumps(row))
 

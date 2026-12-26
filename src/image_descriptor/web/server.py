@@ -2,7 +2,6 @@
 
 import logging
 import os
-import secrets
 import sys
 from pathlib import Path
 
@@ -15,35 +14,36 @@ from image_descriptor.errors import ImageDescriptorError
 from image_descriptor.factory import LLM_TIMEOUT, build_describer
 from image_descriptor.prompts import DEFAULT_STYLE, PROMPT_STYLES
 from image_descriptor.web.app import create_app
-from image_descriptor.web.limits import RequestLimiter
+from image_descriptor.web.limits import PhotoQueue, RequestLimiter
+from image_descriptor.web.settings import WebSettings
 
 # One photo needs two requests, so this is ten photos in ten minutes.
 REQUESTS_PER_VISITOR = 20
 PERIOD_SECONDS = 600
-THREADS = 8
+# Waiting photos keep a thread busy, so some threads must stay free for other requests.
+THREADS = 12
+PHOTOS_AT_ONCE = 5
+LONGEST_QUEUE_SECONDS = 45.0
 
 
 def main() -> None:
     logging.basicConfig(level=logging.WARNING, format="%(levelname)s %(name)s: %(message)s")
     load_dotenv(Path(".env"))
-    host = os.environ.get("HOST", "127.0.0.1")
     try:
-        port = int(os.environ.get("PORT", "8000"))
+        web = WebSettings.from_env(os.environ)
         settings = Settings.from_env(os.environ)
         with httpx.Client(timeout=LLM_TIMEOUT) as client:
             app = create_app(
                 build_describer(settings, client, PROMPT_STYLES[DEFAULT_STYLE]),
-                # A new key at every start only makes unfinished photos expire.
-                secret_key=os.environ.get("SECRET_KEY") or secrets.token_hex(32),
+                secret_key=web.secret_key,
                 limiter=RequestLimiter(REQUESTS_PER_VISITOR, PERIOD_SECONDS),
-                visitor_header=os.environ.get("VISITOR_IP_HEADER", "").strip() or None,
+                queue=PhotoQueue(PHOTOS_AT_ONCE, LONGEST_QUEUE_SECONDS),
+                visitor_header=web.visitor_header,
             )
-            print(f"Open http://{host}:{port} (press Ctrl+C to stop)", flush=True)
-            waitress.serve(app, host=host, port=port, threads=THREADS)
+            print(f"Open http://{web.host}:{web.port} (press Ctrl+C to stop)", flush=True)
+            waitress.serve(app, host=web.host, port=web.port, threads=THREADS)
     except ImageDescriptorError as error:
         sys.exit(f"Error: {error}")
-    except ValueError:
-        sys.exit("Error: PORT must be a number.")
 
 
 if __name__ == "__main__":
