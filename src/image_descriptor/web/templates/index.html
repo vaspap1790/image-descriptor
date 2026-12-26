@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Send a photo. Glimpse marks what it finds and describes it.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <title>Glimpse</title>
+  <link rel="icon" href="{{ url_for('static', filename='icon.svg') }}" type="image/svg+xml">
+  <link rel="preload" href="{{ url_for('static', filename='instrument-sans.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+  <script src="{{ url_for('static', filename='app.js') }}" type="module"></script>
+</head>
+<body class="empty">
+  <svg hidden>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="new" viewBox="0 0 24 24"><path d="M12 4H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-5M18.4 3.6a1.7 1.7 0 0 1 2.4 2.4L13 13.8l-3.2.8.8-3.2z"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5.5 15A1.5 1.5 0 0 1 4 13.5v-8A1.5 1.5 0 0 1 5.5 4h8A1.5 1.5 0 0 1 15 5.5"/></symbol>
+  </svg>
+
+  <header>
+    <p class="brand"><svg class="logo" viewBox="4 4 56 56" aria-hidden="true"><path d="M11 31V21A10 10 0 0 1 21 11H31M53 33V43A10 10 0 0 1 43 53H33"/><circle cx="32" cy="32" r="8.5"/></svg>Glimpse</p>
+    <button id="clear" class="plain" type="button"><svg aria-hidden="true"><use href="#new"/></svg>New chat</button>
+  </header>
+
+  <main>
+    <section id="welcome">
+      <h1>What’s in your photo?</h1>
+      <p>Send one. Glimpse marks the everyday things it finds, then describes them.</p>
+    </section>
+    <div id="chat" role="log" aria-label="Chat"></div>
+  </main>
+
+  <form id="composer">
+    <input id="file" type="file" accept="image/jpeg,image/png,image/webp,image/heic" hidden>
+    <button id="choose" type="button">
+      <span class="corners" aria-hidden="true"></span>
+      <span class="round" aria-hidden="true"><svg><use href="#plus"/></svg></span>
+      <span class="words"><b class="first">Choose a photo</b><b class="next">Send another photo</b>
+        <small>or drop or paste it here</small></span>
+    </button>
+  </form>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <h2 id="examples-title">Or try one of these</h2>
+    <ul>
+      {% for name in ("umbrellas", "surfer", "flowers") %}
+      <li><button type="button" aria-label="Try the example photo: {{ name }}"><img src="{{ url_for('static', filename='examples/' ~ name ~ '.jpg') }}" alt=""></button></li>
+      {% endfor %}
+    </ul>
+    <p class="note">Photos are never stored. Only the names and places of the objects reach the language model.</p>
+    <p class="note">Example photos by
+      <a href="https://www.flickr.com/photos/mattbannister/9546010205/">Tower Ten Photography</a>,
+      <a href="https://www.flickr.com/photos/magnera/8521689531/">L.C.Nøttaasen</a> and
+      <a href="https://www.flickr.com/photos/abbybatchelder/5484827300/">abbybatchelder</a>,
+      <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</p>
+  </section>
+
+  <template id="photo-message">
+    <figure class="photo" aria-label="Your photo">
+      <img alt="The photo you sent">
+      <div class="scan" aria-hidden="true" hidden><span class="corners"></span></div>
+      <div class="marks" aria-hidden="true"></div>
+    </figure>
+  </template>
+
+  <template id="reply-message">
+    <article class="reply">
+      <p class="status" role="status" hidden></p>
+      <ul class="objects" aria-label="Objects found. Choose one to see it in the photo." hidden></ul>
+      <p class="text" hidden></p>
+      <button class="copy plain" type="button" hidden><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy</span></button>
+      <div class="problem" role="alert" hidden><p></p><button type="button">Try again</button></div>
+    </article>
+  </template>
+  <noscript><p class="note">This page needs JavaScript to send photos.</p></noscript>
+</body>
+</html>
