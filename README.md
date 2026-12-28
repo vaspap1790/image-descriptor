@@ -1,3 +1,5 @@
+<img src="src/image_descriptor/web/static/icon.svg" alt="" width="96">
+
 # Glimpse: image descriptor
 
 [![checks](https://github.com/vaspap1790/image-descriptor/actions/workflows/checks.yml/badge.svg)](https://github.com/vaspap1790/image-descriptor/actions/workflows/checks.yml)
